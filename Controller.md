@@ -7,7 +7,7 @@ A controller's lifespan consists of three stages:
 ```js
 excellent.addController('myController', function(/* ctrl */) {
 
-    // Stage 1: Initialization
+    // STAGE-1: Initialization
     // - We set up all the handlers that our controller needs;
     // - We can initialize controller inheritance here;
     // - We can modify the element already, via 'ctrl.node';
@@ -18,13 +18,13 @@ excellent.addController('myController', function(/* ctrl */) {
     };
 
     this.onInit = function() {
-        // Stage 2: All controllers have finished their initialization,
+        // STAGE-2: All controllers have finished their initialization,
         //          and are now ready to communicate with each other,
         //          i.e. only now you can use methods send and post.
     };
 
     this.onDestroy = function() {
-        // Stage 3: Our element has been removed from the DOM,
+        // STAGE-3: Our element has been removed from the DOM,
         //          time to release all associated resources.
     };
 
