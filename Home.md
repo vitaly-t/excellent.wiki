@@ -1,4 +1,4 @@
-I am currently working on the documentation. Please check back later. I appreciate your patience!
+I am currently working on the documentation, and appreciate your patience!
 
 Pages available so far:
 
