@@ -1,0 +1,33 @@
+```js
+(function (e) {
+    'use strict';
+
+    function myModule(/* self */) {
+        /*
+        * Module initialization happens here on this/self object,
+        * for all the controllers this module implements.
+        *
+        * this = self
+        *
+        * And you have access to services here via `e.services`
+        * */
+
+        this.movable = function (/* ctrl */) {
+            // implements a controller that makes an element movable
+        };
+
+        this.collapsible = function (/* ctrl */) {
+            // implements a controller that makes an element collapsible
+        };
+
+        this.effects = {
+            fadeOut: function () {
+                // Implements a controller that makes element fade out when hiding
+            }
+        };
+    }
+
+    e.addModule('myModule', myModule);
+
+})(excellent);
+```
