@@ -1,4 +1,4 @@
-A module implements reusable controllers:
+Main purpose of modules is to implement reusable controllers, making them easy to re-distribute.
 
 ```js
 (function (e) {
@@ -37,3 +37,6 @@ An application that includes such module can use its controllers by their full n
 ```html
 <div e-bind="myModule.movable, myModule.effects.fadeIn, myModule.effects.fadeOut">
 ```
+
+You can also use modules for non-reusable components, splitting the logic of your application.
+
