@@ -7,7 +7,6 @@ At its very core sits the notion of a `controller`, which is a function linked t
 ```
 Implementing the controller, and registering it:
 ```js
-
 excellent.addController('myController', function() {
     // controller implementation
 
