@@ -19,7 +19,7 @@ excellent.addController('myController', function() {
 });
 ```
 
-So typically, a controller first finds the recipient controllers it wants to send the data, and then sends it.
+Typically, a controller finds the recipient controller it wants to send the data, and then sends it.
 
 **Example**
 
