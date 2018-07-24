@@ -33,3 +33,9 @@ A module implements reusable controllers:
 
 })(excellent);
 ```
+
+An application that includes such module can use its controllers by their full name:
+
+```html
+<div e-bind="myModule.movable, myModule.collapsible, myModule.effects.fadeOut">
+```
