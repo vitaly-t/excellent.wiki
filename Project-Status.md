@@ -8,5 +8,7 @@ If you have interest in this project in its early stage, this is the first page 
 
 Check back for updates. A lot more coming soon.
 
+---
+
 Last Updated: 24/07/2018
 
