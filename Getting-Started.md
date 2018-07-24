@@ -10,3 +10,11 @@ Once the project reaches its release readiness, it will be installed as `npm i e
 
 # Usage
 
+You just follow the [Concept], adding controllers and linking them to elements with `e-bind`, and that's it.
+
+And if instead of `excellent` you prefer using a different global name, like `$` for example, you can add `e-root`
+to your HTML tag with that:
+
+```html
+<html e-root="$">
+```
