@@ -1,4 +1,4 @@
-A service implements a set of reusable functions:
+A service simply shares its functionality within your app, or even across projects.
 
 ```js
 (function (e) {
@@ -15,13 +15,12 @@ A service implements a set of reusable functions:
     }
 
     // Registering every service implemented here:
-
     e.addService('myService', myService);
 
 })(excellent);
 ```
 
-All controllers and modules can use services via `excellent.services`, at any point of their lifespan.
+Controllers and modules can access it via `excellent.services.myService`, at any point.
 
 **Example**
 
