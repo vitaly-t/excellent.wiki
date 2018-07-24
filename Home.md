@@ -1,7 +1,5 @@
 # Release the hounds!
 
----
-
 Oh well, nada!
 
 As you can see, I haven't even started on this documentation.
