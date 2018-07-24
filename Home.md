@@ -1,7 +1,5 @@
-# Release the hounds!
+I am currently working on the documentation.
 
-Oh well, nada!
+In the meantime, keep an eye on the [Project's Status].
 
-As you can see, I haven't even started on this documentation.
-
-Maybe for the time being it is best to just leave me to my work.
+[Project's Status]:https://github.com/vitaly-t/excellent/wiki/Project-Status
