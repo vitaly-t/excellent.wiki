@@ -33,3 +33,5 @@ excellent.addController('myController', function() {
 
 });
 ```
+
+See also: [Modules](https://github.com/vitaly-t/excellent/wiki/Modules).
