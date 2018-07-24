@@ -24,7 +24,7 @@ creation of controllers that are simple and highly reusable:
 
 For more on reusable controllers, see [Modules](https://github.com/vitaly-t/excellent/wiki/Modules).
 
----
+## Rationale
 
 Large UI frameworks are known to rely on data binding for data watching, exchange and parameterization, which often creates issues with performance, along with HTML full of custom attributes that use some gibberish-like syntax.
 
