@@ -33,3 +33,5 @@ This library's intent is to keep you away from all that, offering you the follow
 * You only use attribute `e-bind`, set to the names of controllers that modify it.
 * Each controller is given direct access to its DOM element, to modify it freely.
 * Controllers communicate with each other directly, no need for data binding.
+
+However, this library can also be used with any other framework side-by-side, without issues.
