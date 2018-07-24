@@ -26,9 +26,8 @@ Typically, a controller finds the recipient controller it wants to send the data
 ```js
 excellent.addController('myController', function(ctrl) {
 
-    // IMPORTANT: Controllers can communicate with each other only after initialization!
-  
     this.onInit = function() {
+        // onInit: means all controllers have finished initialization, and ready to communicate.
 
         var recipient = /* we find the recipient controller here */
         var response1, response2;
@@ -43,3 +42,5 @@ excellent.addController('myController', function(ctrl) {
 
 });
 ```
+
+And this is also how you parameterize controllers, you just send data into it.
