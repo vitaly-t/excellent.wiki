@@ -14,3 +14,11 @@ excellent.addController('myController', function() {
     // this.node = the DOM Element this controller is bound to.
 });
 ```
+
+And you can assign any number of controllers to an element, via a comma-separated list, which inspires
+creation of controllers that are simple and highly reusable:
+
+```html
+<div e-bind="movable, collapsible, fadeIn">
+```
+
