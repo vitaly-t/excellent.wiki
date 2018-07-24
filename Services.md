@@ -20,3 +20,15 @@ A service implements a set of reusable functions:
 ```
 
 All controllers and modules can use services via `excellent.services`, at any point of their lifespan.
+
+**example**
+
+```js
+excellent.addController('myController', function() {
+
+    var myService = excellent.services.myService;
+
+    var msg = myService.getMessage();
+
+});
+```
