@@ -6,8 +6,6 @@ Modules extend on the concept of reusable controllers, making them easy to re-di
 
     function myModule(/* self */) {
         /*
-        * Module initialization: declares and implements controllers.
-        *
         * this = self
         *
         * And you can access services via `e.services`
