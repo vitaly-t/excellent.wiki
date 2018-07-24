@@ -30,4 +30,4 @@ Large modern frameworks heavily rely on data binding for data watching, exchange
 
 This library's intent is to take you away from all that. And this is what it offers instead:
 
-*
+* You have only attribute `e-bind`, with the most simple syntax - comma-separated list of controller names
