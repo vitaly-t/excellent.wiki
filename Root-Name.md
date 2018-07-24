@@ -1,6 +1,6 @@
 The library's root interface is exposed via global variable `excellent`.
 
-You cannot change it, as it will break the reusability of [Modules] and [Services].
+You cannot change it, as it will break reusability of [Modules] and [Services].
 
 However, within your app you can create an alias, by adding attribute `e-root` to the `HTML` tag:
 
