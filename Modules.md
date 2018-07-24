@@ -18,10 +18,10 @@ Main purpose of modules is to implement reusable controllers, making them easy t
         };
 
         this.effects = {
-            fadeIn: function () {
+            fadeIn: function (/* ctrl */) {
                 // Implements a controller that makes element fade in when shown
             },
-            fadeOut: function () {
+            fadeOut: function (/* ctrl */) {
                 // Implements a controller that makes element fade out when hiding
             }
         };
