@@ -18,11 +18,10 @@ A module implements reusable controllers:
             // implements a controller that makes an element movable
         };
 
-        this.collapsible = function (/* ctrl */) {
-            // implements a controller that makes an element collapsible
-        };
-
         this.effects = {
+            fadeIn: function () {
+                // Implements a controller that makes element fade in when shown
+            },
             fadeOut: function () {
                 // Implements a controller that makes element fade out when hiding
             }
@@ -37,5 +36,5 @@ A module implements reusable controllers:
 An application that includes such module can use its controllers by their full name:
 
 ```html
-<div e-bind="myModule.movable, myModule.collapsible, myModule.effects.fadeOut">
+<div e-bind="myModule.movable, myModule.effects.fadeIn, myModule.effects.fadeOut">
 ```
