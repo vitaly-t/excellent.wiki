@@ -12,7 +12,8 @@ Once the project reaches its release readiness, it will be installed as `npm i e
 
 You can simply follow the [Concept], adding controllers and element bindings, and that's it.
 
-And if instead of `excellent` you prefer a different global name, you can add `e-root` to your HTML tag with that:
+And if instead of `excellent` you prefer a different global name within your application,
+you can add `e-root` attribute to your HTML tag with that alternative name:
 
 ```html
 <html e-root="$">
