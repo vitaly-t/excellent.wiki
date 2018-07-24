@@ -30,4 +30,6 @@ Large modern frameworks heavily rely on data binding for data watching, exchange
 
 This library's intent is to take you away from all that. And this is what it offers instead:
 
-* You only use attribute `e-bind`, set to the names of controllers that modify it
+* You only use attribute `e-bind`, set to the names of controllers that modify it.
+* Each controller has direct access to its DOM element, free to modify it as needed.
+* Controllers communicate with each other directly, so data binding is not needed.
