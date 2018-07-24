@@ -1,4 +1,4 @@
-I am currently working on the documentation.
+I am currently working on the documentation. Please check back later. I appreciate your patience!
 
 In the meantime, keep an eye on the [Project's Status].
 
