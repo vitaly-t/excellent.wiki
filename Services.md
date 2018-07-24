@@ -5,16 +5,14 @@ A service implements a set of reusable functions:
     'use strict';
 
     function myService(/* self */) {
-
        // this = self;
 
         this.getMessage = function () {
             return 'Hello World!';
         };
-
     }
 
-    e.addService('myService', myService);
+    e.addService('myService', myService); // registering the service
 
 })(excellent);
 ```
