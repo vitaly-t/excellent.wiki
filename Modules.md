@@ -1,4 +1,4 @@
-Main purpose of modules is to implement reusable controllers, making them easy to re-distribute.
+Modules extend on the concept of reusable controllers, making them easy to re-distribute.
 
 ```js
 (function (e) {
@@ -10,25 +10,24 @@ Main purpose of modules is to implement reusable controllers, making them easy t
         *
         * this = self
         *
-        * And you have access to services here via `e.services`
+        * And you can access services via `e.services`
         * */
 
         this.movable = function (/* ctrl */) {
-            // implements a controller that makes an element movable
+            // makes the element movable
         };
 
         this.effects = {
             fadeIn: function (/* ctrl */) {
-                // Implements a controller that makes element fade in when shown
+                // Fades in the element when shown
             },
             fadeOut: function (/* ctrl */) {
-                // Implements a controller that makes element fade out when hiding
+                // Fades out the element when hiding
             }
         };
     }
 
     // Registering every module implemented here:
-
     e.addModule('myModule', myModule);
 
 })(excellent);
