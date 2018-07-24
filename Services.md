@@ -20,7 +20,7 @@ A service simply shares its functionality within your app, or even across projec
 })(excellent);
 ```
 
-Controllers and modules can access it via `excellent.services.myService`, at any point.
+Controllers and modules can access it via `excellent.services.myService` at any point.
 
 **Example**
 
