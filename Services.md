@@ -27,9 +27,9 @@ Controllers and modules can access it via `excellent.services.myService` at any 
 ```js
 excellent.addController('myController', function() {
 
-    var service = excellent.services.myService;
+    var srv= excellent.services.myService;
 
-    var msg = service.getMessage();
+    var msg = srv.getMessage();
 
 });
 ```
