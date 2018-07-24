@@ -8,6 +8,7 @@ A controller's lifespan consists of three stages:
 excellent.addController('myController', function(/* ctrl */) {
 
     // STAGE-1: Initialization
+
     // - We set up all the handlers that our controller needs;
     // - We can initialize controller inheritance here;
     // - We can modify the element already, via 'ctrl.node';
