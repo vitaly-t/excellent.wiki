@@ -23,3 +23,11 @@ creation of controllers that are simple and highly reusable:
 ```
 
 For more on reusable controllers, see [Modules](https://github.com/vitaly-t/excellent/wiki/Modules).
+
+---
+
+Large modern frameworks heavily rely on data binding for data watching, exchange and parameterization. And this is what makes them heavy, exposed to many performance-related issues (general scalability), and often turning an already perfect HTML into a verbose mess, riddled with many custom attributes that often use some gibberish-like syntax.
+
+This library's intent is to take you away from all that. And this is what it offers instead:
+
+*
