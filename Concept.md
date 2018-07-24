@@ -26,7 +26,7 @@ For more on reusable controllers, see [Modules](https://github.com/vitaly-t/exce
 
 ## Rationale
 
-Large UI frameworks are known to rely on data binding for data watching, exchange and parameterization, which often creates issues with performance, along with HTML full of custom attributes that use some gibberish-like syntax.
+Large UI frameworks are known to rely on data binding for data watching, exchange and parameterization, which often creates issues with performance, along with HTML full of custom attributes that use complex syntax.
 
 This library's intent is to keep you away from all that, offering you the following instead:
 
