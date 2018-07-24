@@ -1,4 +1,4 @@
-Modules extend on the concept of reusable controllers, making them easy to re-distribute.
+Modules extend on the concept of reusable controllers, for easy public re-distribution.
 
 ```js
 (function (e) {
