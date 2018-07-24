@@ -27,7 +27,7 @@
         };
     }
 
-    e.addModule('myModule', myModule);
+    e.addModule('myModule', myModule); // registering the module
 
 })(excellent);
 ```
