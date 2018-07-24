@@ -10,5 +10,6 @@ Implementing the controller, and registering it:
 
 excellent.addController('myController', function() {
     // controller implementation
+    // this.node = the DOM Element object to work with
 });
 ```
