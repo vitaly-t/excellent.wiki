@@ -14,7 +14,9 @@ A service implements a set of reusable functions:
         };
     }
 
-    e.addService('myService', myService); // registering the service
+    // Registering every service implemented here:
+
+    e.addService('myService', myService);
 
 })(excellent);
 ```
