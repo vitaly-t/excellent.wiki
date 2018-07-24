@@ -18,3 +18,5 @@ to your HTML tag with that:
 ```html
 <html e-root="$">
 ```
+
+[Concept]:https://github.com/vitaly-t/excellent/wiki/Concept
