@@ -9,6 +9,7 @@ A controller that wants to receive data is expected to implement `onReceive` han
 
 ```js
 ctrl.onReceive = function(data, sender) {
+    // data = the data that was sent
     // sender = controller object that sent the data
     
     // you can return a response here, if needed
