@@ -44,4 +44,4 @@ excellent.addController('myController', function(ctrl) {
 });
 ```
 
-And this is also how you parameterize controllers, you just send data into it.
+And this is also how you parameterize controllers: you find it, and send it the required data.
