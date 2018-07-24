@@ -27,7 +27,8 @@ Typically, a controller finds the recipient controller it wants to send the data
 excellent.addController('myController', function(ctrl) {
 
     this.onInit = function() {
-        // onInit: means all controllers have finished initialization, and ready to communicate.
+        // onInit: means all controllers have finished initialization,
+        //         and are now ready to communicate with each other.
 
         var recipient = /* we find the recipient controller here */
         var response1, response2;
