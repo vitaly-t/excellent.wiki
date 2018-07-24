@@ -26,10 +26,10 @@ For more on reusable controllers, see [Modules](https://github.com/vitaly-t/exce
 
 ---
 
-Large UI frameworks are known to rely on data binding for data watching, exchange and parameterization, which often creates issues with performance, plus HTML riddled with custom attributes that use some gibberish-like syntax.
+Large UI frameworks are known to rely on data binding for data watching, exchange and parameterization, which often creates issues with performance, along with HTML full of custom attributes that use some gibberish-like syntax.
 
-This library's intent is to keep you away from all that. And this is what it offers instead:
+This library's intent is to keep you away from all that, offering you the following instead:
 
 * You only use attribute `e-bind`, set to the names of controllers that modify it.
-* Each controller has direct access to its DOM element, free to modify it as needed.
-* Controllers communicate with each other directly, so data binding is not needed.
+* Each controller is given direct access to its DOM element, to modify it freely.
+* Controllers communicate with each other directly, no need for data binding.
