@@ -38,5 +38,6 @@ An application that includes such module can use its controllers by their full n
 <div e-bind="myModule.movable, myModule.effects.fadeIn, myModule.effects.fadeOut">
 ```
 
-You can also use modules for non-reusable components, splitting the logic of your application.
+You can also use modules for non-reusable components, splitting the logic of your application,
+thus modulating it.
 
