@@ -8,6 +8,8 @@ A service implements a set of reusable functions:
        // this = self;
 
         this.getMessage = function () {
+            // can use other services here, via e.services
+
             return 'Hello World!';
         };
     }
