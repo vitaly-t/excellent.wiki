@@ -19,6 +19,6 @@ And you can assign any number of controllers to an element, via a comma-separate
 creation of controllers that are simple and highly reusable:
 
 ```html
-<div e-bind="movable, collapsible, fadeIn">
+<div e-bind="movable, collapsible, fadeOut">
 ```
 
