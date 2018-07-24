@@ -18,3 +18,5 @@ A service implements a set of reusable functions:
 
 })(excellent);
 ```
+
+All controllers and modules can use services via `excellent.services`, at any point of their lifespan.
