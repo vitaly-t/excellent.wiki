@@ -6,8 +6,7 @@ A module implements reusable controllers:
 
     function myModule(/* self */) {
         /*
-        * Module initialization happens here on this/self object,
-        * for all the controllers this module implements.
+        * Module initialization: declares and implements controllers.
         *
         * this = self
         *
