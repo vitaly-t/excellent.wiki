@@ -1,3 +1,5 @@
+A module implements reusable controllers:
+
 ```js
 (function (e) {
     'use strict';
