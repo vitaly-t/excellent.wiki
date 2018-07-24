@@ -27,7 +27,9 @@ Main purpose of modules is to implement reusable controllers, making them easy t
         };
     }
 
-    e.addModule('myModule', myModule); // registering the module
+    // Registering every module implemented here:
+
+    e.addModule('myModule', myModule);
 
 })(excellent);
 ```
