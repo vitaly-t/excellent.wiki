@@ -1,5 +1,5 @@
-I am currently writing this documentation, and appreciate your patience!
+Best is to start with the [Concept] behind this project.
 
-See available pages on the right, starting with the [Concept] ;)
+It is incredibly simple, and will get you started in 5 minutes.
 
 [Concept]:https://github.com/vitaly-t/excellent/wiki/Concept
