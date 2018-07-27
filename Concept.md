@@ -34,4 +34,4 @@ This library's intent is to keep you away from all that, offering you the follow
 * Each controller is given direct access to its DOM element, to modify it freely.
 * Controllers communicate with each other directly, no need for data binding.
 
-As a bonus, this library can be used with any other framework side-by-side, without conflicts.
+And this library can be used with any other framework side-by-side, without conflicts.
