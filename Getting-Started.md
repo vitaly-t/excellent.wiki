@@ -1,7 +1,7 @@
 # Installation
 
 ```
-$ npm install excellent.js --save
+$ npm install excellent.js
 ```
 
 Use `src/excellent.js` in your app for debugging, and `src/excellent.min.js` for distribution.
