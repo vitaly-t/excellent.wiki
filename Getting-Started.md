@@ -4,7 +4,7 @@
 $ npm install excellent.js --save
 ```
 
-The entire library is in file `src/excellent.js`. And if you install dependencies and run `npm run build`, it will generate `src/excellent.min.js` for your distribution.
+The entire library is in file `src/excellent.js`. And if you install dependencies and run `npm run build`, it will generate minified file `src/excellent.min.js` for your distribution.
 
 
 # Usage
