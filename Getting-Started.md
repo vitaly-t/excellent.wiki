@@ -8,7 +8,7 @@ The entire library is in file `src/excellent.js`. And if you install dependencie
 
 # Usage
 
-The best to learn is always by looking at the working examples, and so here they are.
+The best way to learn is always by looking at the working examples, and so here they are.
 
 * A static controller that changes some text styles: [Plunker](http://plnkr.co/edit/tMOQz7IpxMUBnNrHItbM?p=preview).
 * Adding alias `app` to `excellent` as the root name (see [Root Name]): [Plunker](http://plnkr.co/edit/aVH0oOJYtfkhTCeeavQd?p=preview)
