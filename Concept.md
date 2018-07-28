@@ -5,7 +5,7 @@ At its very core sits the notion of a `controller`, which is a function linked t
 ```html
 <div e-bind="myController">
 ```
-Such an element is often referred to in this library as `controlled element`.
+Such an element is then often referred to in this library as `controlled element`.
 
 Implementing the controller, and registering it:
 ```js
