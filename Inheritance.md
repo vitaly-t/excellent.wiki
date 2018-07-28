@@ -5,7 +5,7 @@ excellent.addController('myController', function(/* ctrl */) {
     this.onInit = function() {
         var ext = this.extend('anotherController'); // extending another controller
 
-        // ext = new controller created, or an existing one, if it was already on the list
+        // ext = new controller created, or an existing one, if already listed
     };
 });
 ```
