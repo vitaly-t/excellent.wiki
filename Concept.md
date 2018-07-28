@@ -15,7 +15,7 @@ excellent.addController('myController', function(ctrl) {
     // And here you implement your controller...
 
     // this.node = the DOM Element this controller is linked to,
-    // so it can be accessed and modified directly.
+    // so this controller can work with its element directly.
 });
 ```
 
