@@ -12,6 +12,8 @@ In order to become accessible, each controller needs to be registered:
 excellent.addController('myController', function(/* ctrl */) {
     // this = ctrl
 
+    // And here you implement your controller...
+
     // this.node = the DOM Element this controller is linked to,
     // so it can be accessed and modified directly.
 });
