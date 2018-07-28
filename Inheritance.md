@@ -12,5 +12,4 @@ excellent.addController('myController', function(/* ctrl */) {
 
 A controller can extend any number of controllers this way, by calling `extend` multiple times.
 
-This way you can even create a controller that serves simply as a short alias to a list of other
-controllers.
+This way you can also alias a list of controllers into a single controller name.
