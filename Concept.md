@@ -7,7 +7,7 @@ At its very core sits the notion of a `controller`, which is a function linked t
 ```
 > :information_source: <i>Such an element is then often referred to in this library as `controlled element`.</i>
 
-Implementing the controller, and registering it:
+In order to become accessible, each controller needs to be registered:
 ```js
 excellent.addController('myController', function(/* ctrl */) {
     // this = ctrl
