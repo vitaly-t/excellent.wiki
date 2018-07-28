@@ -3,13 +3,24 @@ A controller can inherit from other controllers, to extend or override their fun
 ```js
 excellent.addController('myController', function(/* ctrl */) {
     this.onInit = function() {
-        var ext = this.extend('anotherController'); // extending another controller
+        var extCtrl = this.extend('anotherController'); // extending another controller
 
-        // ext = new controller created, or an existing one, if already listed
+        // extCtrl = new controller created, or an existing one
     };
 });
 ```
 
-A controller can extend any number of controllers this way, by calling `extend` multiple times.
+A controller can extend any number of controllers this way, either by calling `extend` multiple times,
+or by passing it multiple controllers at once:
+
+```js
+excellent.addController('myController', function(/* ctrl */) {
+    this.onInit = function() {
+        var extCtrls = this.extend(['ctrlName1, ctrlName2']); // extending multiple controllers
+
+        // extCtrls = array of controllers (either created or an existing ones)
+    };
+});
+```
 
 This way you can also alias a list of controllers into a single controller name, for a shorter syntax.
