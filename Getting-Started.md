@@ -39,5 +39,5 @@ The example below creates a simple controller `warning` that statically changes 
 </script>
 ```
 
-See also: [Root name](https://github.com/vitaly-t/excellent/wiki/Root-Name).
+See also: [Root Name](https://github.com/vitaly-t/excellent/wiki/Root-Name).
 
