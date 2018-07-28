@@ -10,6 +10,6 @@ The entire library is in file `src/excellent.js`. And if you install dependencie
 
 The best to learn is always by looking at the working examples, and so here they are.
 
-* A dumb static controller that changes some text styles: [Plunker](http://plnkr.co/edit/tMOQz7IpxMUBnNrHItbM?p=preview).
+* A static controller that changes some text styles: [Plunker](http://plnkr.co/edit/tMOQz7IpxMUBnNrHItbM?p=preview).
 
 
