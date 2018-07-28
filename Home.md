@@ -1,5 +1,6 @@
-The best way to start is with the [Concept] behind this project.
+I would recommend to start with the very simple [Concept] behind this project.
 
-It is incredibly simple, and will get you started in 2 minutes.
+But you can, of course skip it, and jump right into [Getting Started](https://github.com/vitaly-t/excellent/wiki/Getting-Started).
 
 [Concept]:https://github.com/vitaly-t/excellent/wiki/Concept
+
