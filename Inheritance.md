@@ -16,9 +16,11 @@ or by passing it multiple controllers at once:
 ```js
 excellent.addController('myController', function(/* ctrl */) {
     this.onInit = function() {
-        var extCtrls = this.extend(['ctrlName1, ctrlName2']); // extending multiple controllers
 
-        // extCtrls = array of controllers (either created or an existing ones)
+        // extending multiple controllers:
+        var extCtrls = this.extend(['ctrlName1, ctrlName2', 'ctrlName3']);
+
+        // extCtrls = array with 3 controllers (either created or an existing ones)
     };
 });
 ```
