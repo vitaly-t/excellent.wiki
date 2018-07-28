@@ -1,4 +1,4 @@
-A controller can inherit functionality of other controllers, to extend or override their functionality:
+A controller can inherit from other controllers, to extend or override their functionality:
 
 ```js
 excellent.addController('myController', function(/* ctrl */) {
