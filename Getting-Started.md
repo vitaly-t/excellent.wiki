@@ -16,10 +16,9 @@ The best way to learn is always by looking at some working examples, so here the
 | Adding alias `app` to `excellent` as the root name (see [Root Name])      | [open](http://plnkr.co/edit/vWG925FO0EBRRJvKNO9Z?p=preview)
 | Two controllers used for the same element | [open](http://plnkr.co/edit/CIFsdcom7ufylSRRZflk?p=preview)
 | Derivation / Inheritance of controllers (see [Inheritance]) | [open](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview) 
-
-* Generating simple/static elements: [Plunker](http://plnkr.co/edit/IBdNp749POjJoRjG5JeJ?p=preview).
-* Generating controlled elements: [Plunker](http://plnkr.co/edit/zRciDGFo86LmgHpWuAPo?p=preview).
-* Using [Modules] and [Services]: [Plunker](http://plnkr.co/edit/xAOAb6SSDqyfrPktKHPp?p=preview)
+| Generating simple/static elements | [open](http://plnkr.co/edit/IBdNp749POjJoRjG5JeJ?p=preview)
+| Generating controlled elements | [open](http://plnkr.co/edit/zRciDGFo86LmgHpWuAPo?p=preview).
+| Using [Modules] and [Services] | [open](http://plnkr.co/edit/xAOAb6SSDqyfrPktKHPp?p=preview)
 
 [Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
