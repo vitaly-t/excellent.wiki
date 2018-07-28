@@ -15,7 +15,7 @@ The best way to learn is always by looking at the working examples, and so here 
 * Two controllers used for the same element: [Plunker](http://plnkr.co/edit/CIFsdcom7ufylSRRZflk?p=preview)
 * Derivation / Inheritance of controllers (see [Inheritance]): [Plunker](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview)
 * Generating simple/static elements: [Plunker](http://plnkr.co/edit/IBdNp749POjJoRjG5JeJ?p=preview).
-* Generating controlled elements: [Plunker](http://plnkr.co/edit/1aT5OeloYli93z3Hr8A8?p=preview).
+* Generating controlled elements: [Plunker](http://plnkr.co/edit/zRciDGFo86LmgHpWuAPo?p=preview).
 * Using [Modules] and [Services]: [Plunker](http://plnkr.co/edit/xAOAb6SSDqyfrPktKHPp?p=preview)
 
 [Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
