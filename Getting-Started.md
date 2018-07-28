@@ -1,12 +1,11 @@
 # Installation
 
-While the project is under development, there are no releases yet, so you can only clone it.
+```
+$ npm install excellent.js --save
+```
 
-The infrastructure is also getting updated frequently, but the entire code is in `src\index.js`.
+The entire library is in file `src/excellent.js`. And if you install dependencies and run `npm run build`, it will generate `src/excellent.min.js` for your distribution.
 
-And if you want its minified version, you can install dependencies, and then run `npm run build`, which will create file `excellent.min.js` within the project's root.
-
-Once the project reaches its release readiness, it will be installed as `npm i excellent.js`.
 
 # Usage
 
