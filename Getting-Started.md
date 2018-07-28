@@ -16,6 +16,9 @@ The best way to learn is always by looking at the working examples, and so here 
 * Derivation / Inheritance of controllers (see [Inheritance]): [Plunker](http://plnkr.co/edit/8oN7Cr4JRU9ODczHO0Sr?p=preview)
 * Generating simple/static elements: [Plunker](http://plnkr.co/edit/q7aJH7tSh7tqanY5bit3?p=preview).
 * Generating controlled elements: [Plunker](http://plnkr.co/edit/1aT5OeloYli93z3Hr8A8?p=preview).
+* Using [Modules] and [Services]: [Plunker](http://plnkr.co/edit/xAOAb6SSDqyfrPktKHPp?p=preview)
 
+[Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
+[Services]:https://github.com/vitaly-t/excellent/wiki/Services
 [Root Name]:https://github.com/vitaly-t/excellent/wiki/Root-Name
 [Inheritance]:https://github.com/vitaly-t/excellent/wiki/Inheritance
