@@ -13,4 +13,6 @@ The best to learn is always by looking at the working examples, and so here they
 * A static controller that changes some text styles: [Plunker](http://plnkr.co/edit/tMOQz7IpxMUBnNrHItbM?p=preview).
 * Adding alias `app` to `excellent` as the root name (see [Root Name]): [Plunker](http://plnkr.co/edit/aVH0oOJYtfkhTCeeavQd?p=preview)
 
+More examples will be published soon ;)
+
 [Root Name]:https://github.com/vitaly-t/excellent/wiki/Root-Name
