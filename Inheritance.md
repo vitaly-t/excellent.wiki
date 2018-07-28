@@ -26,3 +26,5 @@ excellent.addController('myController', function(/* ctrl */) {
 ```
 
 This way you can also alias a list of controllers into a single controller name, for a shorter syntax.
+
+See an [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
