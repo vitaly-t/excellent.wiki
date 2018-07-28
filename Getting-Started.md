@@ -14,8 +14,8 @@ The best way to learn is always by looking at the working examples, and so here 
 * Adding alias `app` to `excellent` as the root name (see [Root Name]): [Plunker](http://plnkr.co/edit/aVH0oOJYtfkhTCeeavQd?p=preview)
 * Two controllers used one the same element: [Plunker](http://plnkr.co/edit/HjNHx3VIpYFwzR1Zd4PF?p=preview)
 * Derivation / Inheritance of controllers (see [Inheritance]): [Plunker](http://plnkr.co/edit/8oN7Cr4JRU9ODczHO0Sr?p=preview)
-* Controller generating static elements: [Plunker](http://plnkr.co/edit/q7aJH7tSh7tqanY5bit3?p=preview).
-
+* Generating simple/static elements: [Plunker](http://plnkr.co/edit/q7aJH7tSh7tqanY5bit3?p=preview).
+* Generating controlled elements: [Plunker](http://plnkr.co/edit/1aT5OeloYli93z3Hr8A8?p=preview).
 
 [Root Name]:https://github.com/vitaly-t/excellent/wiki/Root-Name
 [Inheritance]:https://github.com/vitaly-t/excellent/wiki/Inheritance
