@@ -1,4 +1,4 @@
-Best is to start with the [Concept] behind this project.
+The best way to start is with the [Concept] behind this project.
 
 It is incredibly simple, and will get you started in 5 minutes.
 
