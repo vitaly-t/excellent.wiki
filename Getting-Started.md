@@ -8,6 +8,8 @@ The entire library is in file `src/excellent.js`. And if you install dependencie
 
 # Usage
 
+The example below creates a simple controller `warning` that statically changes colors.
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -37,8 +39,5 @@ The entire library is in file `src/excellent.js`. And if you install dependencie
 </script>
 ```
 
-You can simply follow the [Concept], adding controllers and element bindings, and that's it.
-
 See also: [Root name](https://github.com/vitaly-t/excellent/wiki/Root-Name).
 
-[Concept]:https://github.com/vitaly-t/excellent/wiki/Concept
