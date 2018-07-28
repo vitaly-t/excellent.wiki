@@ -21,7 +21,7 @@ The entire library is in file `src/excellent.js`. And if you install dependencie
 </body>
 </html>
 
-<script type="application/javascript">
+<script>
 
     excellent.addController('warning', function (/* self */) {
         this.onInit = function () {
