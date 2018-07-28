@@ -24,7 +24,7 @@ creation of controllers that are simple and highly reusable:
 <div e-bind="movable, collapsible, fadeOut">
 ```
 
-For more on reusable controllers, see [Modules](https://github.com/vitaly-t/excellent/wiki/Modules).
+For more on reusability of controllers, see [Modules](https://github.com/vitaly-t/excellent/wiki/Modules) and [Inheritance](https://github.com/vitaly-t/excellent/wiki/Modules).
 
 ## Rationale
 
