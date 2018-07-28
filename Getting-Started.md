@@ -14,7 +14,7 @@ The best way to learn is always by looking at the working examples, and so here 
 * Adding alias `app` to `excellent` as the root name (see [Root Name]): [Plunker](http://plnkr.co/edit/vWG925FO0EBRRJvKNO9Z?p=preview)
 * Two controllers used for the same element: [Plunker](http://plnkr.co/edit/CIFsdcom7ufylSRRZflk?p=preview)
 * Derivation / Inheritance of controllers (see [Inheritance]): [Plunker](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview)
-* Generating simple/static elements: [Plunker](http://plnkr.co/edit/q7aJH7tSh7tqanY5bit3?p=preview).
+* Generating simple/static elements: [Plunker](http://plnkr.co/edit/IBdNp749POjJoRjG5JeJ?p=preview).
 * Generating controlled elements: [Plunker](http://plnkr.co/edit/1aT5OeloYli93z3Hr8A8?p=preview).
 * Using [Modules] and [Services]: [Plunker](http://plnkr.co/edit/xAOAb6SSDqyfrPktKHPp?p=preview)
 
