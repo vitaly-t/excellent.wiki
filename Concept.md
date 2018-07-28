@@ -9,7 +9,7 @@ At its very core sits the notion of a `controller`, which is a function linked t
 
 In order to become accessible, each controller needs to be registered:
 ```js
-excellent.addController('myController', function(/* ctrl */) {
+excellent.addController('myController', function(ctrl) {
     // this = ctrl
 
     // And here you implement your controller...
