@@ -8,7 +8,7 @@ Use `src/excellent.js` in your app for debugging, and `src/excellent.min.js` for
 
 # Usage
 
-The best way to learn is always by looking at the working examples, and so here they are.
+The best way to learn is always by looking at some working examples, so here they are.
 
 * A static controller that changes some text styles: [Plunker](http://plnkr.co/edit/6kj2uyQmhcWqWzIfz0CA?p=preview).
 * Adding alias `app` to `excellent` as the root name (see [Root Name]): [Plunker](http://plnkr.co/edit/vWG925FO0EBRRJvKNO9Z?p=preview)
