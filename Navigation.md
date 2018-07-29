@@ -31,6 +31,9 @@ excellent.addController('myController', function(ctrl) {
 
             c1.send('Hello 1'); // synchronously sending a message to controller
             c2.post('Hello 2'); // asynchronously sending a message to controller
+
+            // or we can invoke any custom method that we know exists:
+            c1.myCustomMethod(/* parameters */);
         });
     };
     
