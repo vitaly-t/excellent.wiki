@@ -16,7 +16,7 @@ This library adds 3 methods to simplify search for <i>controlled elements</i>, u
 Every controlled element has property `controllers` - object with named controllers linked to the element.
 
 ```js
-excellent.addController('myController', ctrl) {
+excellent.addController('myController', function(ctrl) {
     // ctrl = this
 
     this.onInit = function() {
@@ -35,5 +35,5 @@ excellent.addController('myController', ctrl) {
         });
     };
     
-}
+});
 ```
