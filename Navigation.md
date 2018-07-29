@@ -25,7 +25,7 @@ excellent.addController(ctrl) {
         ce.forEach(function(e) {
             var controllers = e.controllers; // all controller objects of the element
             controllers.forEach(function() {
-                c.post('Hello!'); // Asynchronously sending a message each each controller.
+                c.post('Hello!'); // Asynchronously sending a message to each controller.
             });
         });
     };
