@@ -11,7 +11,7 @@ This library adds 3 methods to simplify search for <i>controlled elements</i>, u
 | :------------- |:-------------|
 | `excellent.find(selectors)`  | Searches for controlled elements in the entire document. |
 | `ctrl.find(selectors)`  | Searches for controlled elements within children. |
-| `ctrl.findOne(selectors)`  | Searches for exactly one controlled element within children. It throws an error if multiple or no elements found.|
+| `ctrl.findOne(selectors)`  | Searches for exactly one controlled element within children. It throws an error, if multiple or no elements found.|
 
 Each of the above methods can be used only after initialization. And every <i>controlled element</i> has property `controllers` - object with named controllers linked to the element.
 
