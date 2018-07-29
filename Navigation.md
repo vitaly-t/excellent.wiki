@@ -13,8 +13,9 @@ This library adds 5 methods to simplify search for <i>controlled elements</i>, u
 | `excellent.findControllers(ctrlName)`  | Searches for controllers in the document that match the specified controller name. |
 | `ctrl.find(selectors)`  | Searches for controlled elements within children. |
 | `ctrl.findOne(selectors)`  | Searches for exactly one controlled element within children. It throws an error, if multiple or no elements found.|
+| `ctrl.findControllers(ctrlName)`  | Searches for child controllers that match the specified controller name. |
 
-Each of the above methods can be used only after initialization. And every <i>controlled element</i> has property `controllers` - object with named controllers linked to the element.
+Each of the above methods will skip uninitialized elements or controllers, so they should be used after initialization.
 
 ```js
 excellent.addController('myController', function(ctrl) {
