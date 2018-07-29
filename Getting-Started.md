@@ -22,6 +22,8 @@ The best way to learn is always by looking at some working examples, so here the
 | Communication between controllers and the app | [open](http://plnkr.co/edit/8QpV8UgJ2tpfsueZYpfU?p=preview)
 | Complex demo with many features used | [open](http://plnkr.co/edit/Facol7fPl3U30AZpzxNA?p=preview)
 
+If you think that I am still missing something in those examples, please let me know, and I will add it.
+
 [Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
 [Root Name]:https://github.com/vitaly-t/excellent/wiki/Root-Name
