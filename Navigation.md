@@ -5,11 +5,12 @@ Since this library is all about direct DOM usage, you have all your standard sea
 * Methods on the document level, like `document.querySelectorAll(selectors)`, etc.
 * Methods on the element level inside controllers, via `this.node` property.
 
-This library adds 3 methods to simplify search for <i>controlled elements</i>, using standard `selectors`:
+This library adds 5 methods to simplify search for <i>controlled elements</i>, using standard `selectors`:
 
 | Method        | Details |   
 | :------------- |:-------------|
 | `excellent.find(selectors)`  | Searches for controlled elements in the entire document. |
+| `excellent.findControllers(ctrlName)`  | Searches for matching-name controllers in the entire document. |
 | `ctrl.find(selectors)`  | Searches for controlled elements within children. |
 | `ctrl.findOne(selectors)`  | Searches for exactly one controlled element within children. It throws an error, if multiple or no elements found.|
 
