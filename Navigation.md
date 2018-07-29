@@ -13,3 +13,4 @@ This library adds 3 methods to simplify search for <i>controlled elements</i>, u
 | `ctrl.find(selectors)`  | Searches for controlled elements within children. |
 | `ctrl.findOne(selectors)`  | Searches for exactly one controlled element within children. It throws an error if multiple or no elements found.|
 
+Every controlled element has property `controllers`, which is an array of controller objects linked to the element.
