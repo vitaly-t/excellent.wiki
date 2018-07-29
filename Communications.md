@@ -8,7 +8,7 @@ Each controller object has two functions for sending data to other controllers:
 A controller that wants to receive data is expected to implement `onReceive` handler:
 
 ```js
-excellent.addController('myController', function() {
+excellent.addController('recipient', function() {
  
     this.onReceive = function(data, sender) {
         // data = the data that was sent
@@ -30,15 +30,14 @@ excellent.addController('myController', function(ctrl) {
         // onInit: means all controllers have finished initialization,
         //         and are now ready to communicate with each other.
 
-        var recipient = /* we find the recipient controller here */
-        var response1, response2;
-       
-        response1 = recipient.send('Hello!');
-
-        recipient.post('Good Day!', function(r) {
-            response2 = r;
+        // Send data to every child controller of this controller:
+        ctrl.findControllers('recipient').forEach(function(r) {
+            var response = r.send('Good Day!'); // sending data synchronously
         });
 
+        // See also:
+        // 1) excellent.findControllers(ctrlName) - will find all controllers in the document
+        // 2) post(data, [cb]) - will send data asynchronously
     };
 
 });
