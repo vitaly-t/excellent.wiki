@@ -22,10 +22,9 @@ excellent.addController('myController', ctrl) {
     this.onInit = function() {
         var ce = ctrl.find('*'); // finds all controlled DOM elements among children
         ce.forEach(function(e) {
-            // we can access controllers by their name;
 
             // Suppose the element has e-bind="ctrl_1, ctrl_2, ctrl_3",
-            // then we can access each controller like this:
+            // then we can access each controller via its name:
 
             var c1 = e.controllers.ctrl_1;
             var c2 = e.controllers.ctrl_2;
