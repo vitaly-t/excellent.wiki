@@ -10,7 +10,7 @@ This library adds 5 methods to simplify search for <i>controlled elements</i>, u
 | Method        | Details |   
 | :------------- |:-------------|
 | `excellent.find(selectors)`  | Searches for controlled elements in the entire document. |
-| `excellent.findControllers(ctrlName)`  | Searches for matching-name controllers in the entire document. |
+| `excellent.findControllers(ctrlName)`  | Searches for controllers in the document that match the specified controller name. |
 | `ctrl.find(selectors)`  | Searches for controlled elements within children. |
 | `ctrl.findOne(selectors)`  | Searches for exactly one controlled element within children. It throws an error, if multiple or no elements found.|
 
