@@ -23,12 +23,11 @@ excellent.addController('myController', function(ctrl) {
         var ce = ctrl.find('*'); // finds all controlled DOM elements among children
         ce.forEach(function(e) {
 
-            // Suppose the element has e-bind="ctrl_1, ctrl_2, ctrl_3",
+            // Suppose the element has e-bind="ctrl_1, ctrl_2",
             // then we can access each controller via its name:
 
             var c1 = e.controllers.ctrl_1;
             var c2 = e.controllers.ctrl_2;
-            var c3 = e.controllers.ctrl_3;
 
             c1.send('Hello 1'); // synchronously sending a message to controller
             c2.post('Hello 2'); // asynchronously sending a message to controller
