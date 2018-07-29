@@ -5,7 +5,7 @@ Since this library is all about direct DOM usage, you have all your standard sea
 * Methods on the document level, like `document.querySelectorAll(selectors)`, etc.
 * Methods on the element level inside controllers, via `this.node` property.
 
-The library however adds some methods to simplify search for controlled elements only:
+This library however adds some methods to simplify search for controlled elements only:
 
 | Method        | Details |   
 | :------------- |:-------------|
