@@ -1,4 +1,4 @@
-This explains how your can locate any element in the DOM.
+### This explains how your can locate any element in the DOM.
 
 Since this library is all about direct DOM usage, you have all your standard search methods:
 
