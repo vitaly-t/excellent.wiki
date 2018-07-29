@@ -30,7 +30,8 @@ excellent.addController('myController', function(ctrl) {
         // onInit: means all controllers have finished initialization,
         //         and are now ready to communicate with each other.
 
-        // Send data to every child controller of this controller:
+        // Send data to every child controller of this controller
+        // that has controller name "recipient":
         ctrl.findControllers('recipient').forEach(function(r) {
             var response = r.send('Good Day!'); // sending data synchronously
         });
