@@ -13,20 +13,20 @@ This library adds 3 methods to simplify search for <i>controlled elements</i>, u
 | `ctrl.find(selectors)`  | Searches for controlled elements within children. |
 | `ctrl.findOne(selectors)`  | Searches for exactly one controlled element within children. It throws an error if multiple or no elements found.|
 
-Every controlled element has property `controllers`, which is an array of controller objects linked to the element.
-
+Every controlled element has property `controllers` - object with named controllers linked to the element.
 
 ```js
-excellent.addController(ctrl) {
+excellent.addController('myController', ctrl) {
     // ctrl = this
 
     this.onInit = function() {
         var ce = ctrl.find('*'); // finds all controlled DOM elements among children
         ce.forEach(function(e) {
-            var controllers = e.controllers; // all controller objects of the element
-            controllers.forEach(function() {
-                c.post('Hello!'); // asynchronously sending a message to each controller
-            });
+            // we can access controllers by their name:
+            var c1 = e.controllers.myController;
+            var c2 = e.controllers.otherController; // in case element had e-bind="myController, otherController"
+
+            c2.post('Hello!'); // asynchronously sending a message to the other controller
         });
     };
     
