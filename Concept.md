@@ -38,4 +38,9 @@ This library's intent is to keep you away from all that, offering you the follow
 * Each controller is given direct access to its DOM element, to modify it freely.
 * Controllers communicate with each other directly, no need for data binding.
 
-And this library can be used with any other framework side-by-side, without conflicts.
+## Reusability
+
+This library can be used with any other framework side-by-side, without conflicts.
+
+This means you can create whole libraries that you can easily integrate into any existing project,
+a since all your code here works directly with DOM, they will just work, right out of the box.
