@@ -36,9 +36,8 @@ excellent.addController('myController', function(ctrl) {
             var response = r.send('Good Day!'); // sending data synchronously
         });
 
-        // See also:
-        // 1) excellent.findControllers(ctrlName) - finds all controllers in the document
-        // 2) post(data, [cb]) - sends data asynchronously
+        // And to find all controllers in the document, you can use:
+        // excellent.findControllers(ctrlName)
     };
 
 });
