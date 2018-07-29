@@ -13,7 +13,7 @@ This library adds 3 methods to simplify search for <i>controlled elements</i>, u
 | `ctrl.find(selectors)`  | Searches for controlled elements within children. |
 | `ctrl.findOne(selectors)`  | Searches for exactly one controlled element within children. It throws an error if multiple or no elements found.|
 
-Each of the above methods can be used only after initialization. And every controlled element has property `controllers` - object with named controllers linked to the element.
+Each of the above methods can be used only after initialization. And every <i>controlled element</i> has property `controllers` - object with named controllers linked to the element.
 
 ```js
 excellent.addController('myController', function(ctrl) {
