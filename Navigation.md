@@ -1,4 +1,4 @@
-### This explains how your can locate any element in the DOM.
+### Finding elements and controllers.
 
 Since this library is all about direct DOM usage, you have all your standard search methods:
 
