@@ -20,7 +20,7 @@ excellent.addController('myController', function(ctrl) {
     // ctrl = this
 
     this.onInit = function() {
-        var ce = ctrl.find('*'); // finds all controlled DOM elements among children
+        var ce = this.find('*'); // finds all controlled DOM elements among children
         ce.forEach(function(e) {
 
             // Suppose the element has e-bind="ctrl_1, ctrl_2",
