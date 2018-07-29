@@ -24,12 +24,12 @@ excellent.addController('myController', ctrl) {
         ce.forEach(function(e) {
             // we can access controllers by their name;
 
-            // Suppose the element has e-bind="myController, otherController1, otherController2",
+            // Suppose the element has e-bind="myController, otherC1, otherC2",
             // then we can access each controller like this:
 
             var c1 = e.controllers.myController; // this is us, i.e. c1 = ctrl
-            var c2 = e.controllers.otherController1;
-            var c3 = e.controllers.otherController2;
+            var c2 = e.controllers.otherC1;
+            var c3 = e.controllers.otherC2;
 
             c2.send('Hello 1'); // synchronously sending a message to controller
             c3.post('Hello 2'); // asynchronously sending a message to controller
