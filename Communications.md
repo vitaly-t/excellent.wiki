@@ -36,7 +36,7 @@ excellent.addController('myController', function(ctrl) {
         });
 
         // See also:
-        // 1) excellent.findControllers(ctrlName) - will find all controllers in the document
+        // 1) excellent.findControllers(ctrlName) - finds all controllers in the document
         // 2) post(data, [cb]) - will send data asynchronously
     };
 
