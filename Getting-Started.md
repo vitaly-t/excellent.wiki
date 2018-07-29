@@ -19,7 +19,7 @@ The best way to learn is always by looking at some working examples, so here the
 | Generating simple/static elements | [open](http://plnkr.co/edit/IBdNp749POjJoRjG5JeJ?p=preview)
 | Generating controlled elements | [open](http://plnkr.co/edit/zRciDGFo86LmgHpWuAPo?p=preview)
 | Using [Modules] and [Services] | [open](http://plnkr.co/edit/xAOAb6SSDqyfrPktKHPp?p=preview)
-| Communicating data between controllers and the app | [open](http://plnkr.co/edit/8QpV8UgJ2tpfsueZYpfU?p=preview)
+| Communication between controllers and the app | [open](http://plnkr.co/edit/8QpV8UgJ2tpfsueZYpfU?p=preview)
 
 [Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
