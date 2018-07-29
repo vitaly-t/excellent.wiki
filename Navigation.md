@@ -9,7 +9,7 @@ The library adds some methods to simplify search for controlled elements only:
 
 | Method        | Details |   
 | :------------- |:-------------|
-| `exellent.find(selectors)`  | Searches for controlled elements in the entire document. |
+| `excellent.find(selectors)`  | Searches for controlled elements in the entire document. |
 | `ctrl.find(selectors)`  | Like calling `ctrl.node.querySelectAll(selectors)`, but filtered to controlled elements only. |
 | `ctrl.findOne(selectors)`  | Same as `ctrl.find(selectors)`, but expects and returns just one element, or else throws an error. |
 
