@@ -70,7 +70,7 @@ See also [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
 You can even take it a notch further, and implement something like this:
 
 ```js
-function createAlias(name, bindings) {
+function addAlias(name, bindings) {
     app.addController(name, function() {
         this.onInit = this.extend.bind(this, bindings);
     });
@@ -80,5 +80,5 @@ function createAlias(name, bindings) {
 And then use it in your code:
 
 ```js
-createAlias('aliasName', ['ctrl1', 'ctrl2', ...]);
+addAlias('aliasName', ['ctrl1', 'ctrl2', ...]);
 ```
