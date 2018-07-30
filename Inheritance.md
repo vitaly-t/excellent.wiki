@@ -43,7 +43,7 @@ Support for inheritance gives easy way to aliasing controllers, so you do not ha
 So if you have a binding like this:
 
 ```html
-<div e-bind="autoSubmitForm, module1.autoValidate, module2.warnOnClickAway"></div>
+<div e-bind="autoSubmitForm, module1.autoValidate, module2.warnOnClick"></div>
 ```
 
 You can simply alias it with your own controller:
@@ -51,7 +51,7 @@ You can simply alias it with your own controller:
 ```js
 app.addController('autoForm', function() {
     this.onInit = function() {
-        this.extend(['autoSubmitForm', 'module1.autoValidate', 'module2.warnOnClickAway']);
+        this.extend(['autoSubmitForm', 'module1.autoValidate', 'module2.warnOnClick']);
     };
 });
 ```
