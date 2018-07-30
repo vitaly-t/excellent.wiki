@@ -8,8 +8,9 @@ excellent.addController('myController', function(/* ctrl */) {
         this.depends(['anotherController']);
 
         var extCtrl = this.extend('anotherController'); // extending controller
-
         // extCtrl = new controller created, or an existing one
+
+        // You add your own functionality here as needed...
     };
 });
 ```
