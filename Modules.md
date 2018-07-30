@@ -8,7 +8,7 @@ Modules extend on the concept of reusable controllers, towards easy public distr
         /*
         * this = self
         *
-        * And you can access services via `e.services`
+        * And you can access services here via `e.services`
         * */
 
         this.movable = function (/* ctrl */) {
