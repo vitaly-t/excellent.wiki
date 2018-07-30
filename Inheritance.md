@@ -63,7 +63,7 @@ So you can reduce your HTML to just this:
 <div e-bind="autoForm"></div>
 ```
 
-See also an [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
+See also [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
 
 ---
 
