@@ -10,7 +10,7 @@ There will be a proper [online API documentation] later on, based on `jsdoc` com
 
 ### Compatibility
 
-Presently, the library supports all modern browsers. And the oldest supported browser is IE9.
+The library supports all browsers from IE9 and later.
 
 [online API documentation]:https://vitaly-t.github.io/excellent
 [Concept]:https://github.com/vitaly-t/excellent/wiki/Concept
