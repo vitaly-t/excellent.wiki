@@ -40,13 +40,13 @@ Optional dependency diagnostics is particularly useful when controller dynamical
 
 Support for inheritance gives easy way to aliasing controllers, so you do not have to use long-syntax bindings.
 
-So if you have a binding like this:
+If you have a binding like this:
 
 ```html
 <div e-bind="autoSubmitForm, module1.autoValidate, module2.warnOnClick"></div>
 ```
 
-You can simply alias it with your own controller:
+You can simply alias it with another controller:
 
 ```js
 app.addController('autoForm', function() {
@@ -56,7 +56,7 @@ app.addController('autoForm', function() {
 });
 ```
 
-So you can simplify your HTML to just this:
+So you can reduce your HTML to just this:
 
 ```html
 <div e-bind="autoForm"></div>
