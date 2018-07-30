@@ -38,8 +38,28 @@ Optional dependency diagnostics is particularly useful when controller dynamical
 
 ## Aliases
 
-Inheritance gives way to easy aliasing, so you can use ...
+Support for inheritance gives easy way to aliasing controllers, so you do not have to use long-syntax binding.
 
-This way you can also alias a list of controllers into a single controller name, for a shorter syntax.
+So if you have a binding like this:
 
-See an [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
+```html
+<div e-bind="autoSubmitForm, module1.autoValidate, module2.warnOnClickAway"></div>
+```
+
+You can simply alias it with your own controller:
+
+```js
+app.addController('autoForm', function() {
+    this.onInit = function() {
+        this.extend(['autoSubmitForm', 'module1.autoValidate', 'module2.warnOnClickAway']);
+    };
+});
+```
+
+So you can simplify your HTML to just this:
+
+```html
+<div e-bind="autoForm"></div>
+```
+
+See also an [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
