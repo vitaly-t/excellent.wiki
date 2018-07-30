@@ -4,7 +4,7 @@ But if you want, you can skip it, and jump right into [Getting Started](https://
 
 ---
 
-There will be a proper [online API] later on, based on `jsdoc` comments in the code, but for now it is in its infancy.
+<i>30/08/2018 Update:</i> There will be a proper [online API] later on, based on `jsdoc` comments in the code, but for now it is in its infancy.
 
 [online API]:https://vitaly-t.github.io/excellent
 [Concept]:https://github.com/vitaly-t/excellent/wiki/Concept
