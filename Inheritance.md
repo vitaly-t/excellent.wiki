@@ -64,3 +64,21 @@ So you can reduce your HTML to just this:
 ```
 
 See also an [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
+
+---
+
+You can even take it a notch further, and even implement something like this:
+
+```js
+function createAlias(name, bindings) {
+    app.addController(name, function() {
+        this.onInit = this.extend.bind(this, bindings);
+    });
+}
+```
+
+And then use it in your code:
+
+```js
+createAlias('autoForm', ['autoSubmitForm', 'module1.autoValidate', 'module2.warnOnClick']);
+```
