@@ -67,7 +67,7 @@ See also [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
 
 ---
 
-You can even take it a notch further, and even implement something like this:
+You can even take it a notch further, and implement something like this:
 
 ```js
 function createAlias(name, bindings) {
@@ -80,5 +80,5 @@ function createAlias(name, bindings) {
 And then use it in your code:
 
 ```js
-createAlias('autoForm', ['autoSubmitForm', 'module1.autoValidate', 'module2.warnOnClick']);
+createAlias('aliasName', ['ctrl1', 'ctrl2', ...]);
 ```
