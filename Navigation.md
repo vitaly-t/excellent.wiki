@@ -13,7 +13,7 @@ This library adds 5 methods to search through <i>controlled elements</i>, using 
 * [controller.findOne(selectors)](https://vitaly-t.github.io/excellent/EController.html#findOne)
 * [controller.findControllers(ctrlName)](https://vitaly-t.github.io/excellent/EController.html#findControllers)
 
-Each of the above methods will skip uninitialized elements or controllers, so they should be used after initialization.
+Each of the above methods will skip uninitialized controllers, and should be used after initialization.
 
 ```js
 excellent.addController('myController', function(ctrl) {
