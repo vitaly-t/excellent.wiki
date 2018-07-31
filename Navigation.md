@@ -10,7 +10,7 @@ This library adds 5 methods to search through <i>controlled elements</i>, using 
 * [excellent.find(selectors)](https://vitaly-t.github.io/excellent/ERoot.html#findOne)
 * [excellent.findControllers(ctrlName)](https://vitaly-t.github.io/excellent/ERoot.html#findOne)
 * [ctrl.find(selectors)](https://vitaly-t.github.io/excellent/EController.html#find)
-* [ctrl.findOne(selectors)](https://vitaly-t.github.io/excellent/EController.html#findOne
+* [ctrl.findOne(selectors)](https://vitaly-t.github.io/excellent/EController.html#findOne)
 * [ctrl.findControllers(ctrlName)](https://vitaly-t.github.io/excellent/EController.html#findControllers)
 
 Each of the above methods will skip uninitialized elements or controllers, so they should be used after initialization.
