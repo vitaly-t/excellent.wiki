@@ -1,4 +1,4 @@
-The library's root interface is exposed via global variable `excellent`.
+This library's root interface is exposed via global variable `excellent`.
 
 You cannot change it, as it will break reusability of [Modules] and [Services].
 
