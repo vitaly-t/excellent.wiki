@@ -1,11 +1,9 @@
-Controllers communicate with each other in the most simplistic and generic way.
+Using any of the principles explained in the [Navigation], you can find the controller of interest,
+and either call one of its methods directly (when the type is known), or use a more generic and safe approach 
+explained below.
 
-Each controller object has two functions for sending data to other controllers:
-
-* `send(data)` - **synchronously** sends data into the controller
-* `post(data, [cb])` - sends data into the controller **asynchronously**
-
-A controller that wants to receive data is expected to implement `onReceive` handler:
+Controller methods [send] and [post] are there to safely send data, which will be handled, if the controller
+implements `onReceive(data, sender)`, or else nothing will happen.
 
 ```js
 excellent.addController('recipient', function() {
@@ -19,9 +17,7 @@ excellent.addController('recipient', function() {
 });
 ```
 
-Typically, a controller finds the recipient controller it wants to send the data, and then sends it.
-
-**Example**
+Example of sending data:
 
 ```js
 excellent.addController('myController', function(ctrl) {
@@ -43,4 +39,3 @@ excellent.addController('myController', function(ctrl) {
 });
 ```
 
-And this is also how you parameterize controllers: you find it, and send it the required data.
