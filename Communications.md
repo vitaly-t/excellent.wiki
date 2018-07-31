@@ -39,3 +39,5 @@ excellent.addController('myController', function(ctrl) {
 });
 ```
 
+[send]:https://vitaly-t.github.io/excellent/EController.html#send
+[post]:https://vitaly-t.github.io/excellent/EController.html#post
