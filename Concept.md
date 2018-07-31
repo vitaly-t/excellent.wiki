@@ -46,4 +46,4 @@ This means you can create whole libraries of reusable components that you can ea
 into any existing project, a since all your code here works directly with DOM, they will just work,
 right out of the box.
 
-Time to move on to [Getting Started](https://github.com/vitaly-t/excellent/wiki/Getting-Started) ;)
+If you like the overall idea so far, then let's move on to [Getting Started](https://github.com/vitaly-t/excellent/wiki/Getting-Started) ;)
