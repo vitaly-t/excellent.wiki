@@ -39,7 +39,7 @@ Optional dependency diagnostics is mainly useful when controller dynamically gen
 
 ## Aliases
 
-Support for inheritance gives easy way to aliasing controllers, so you do not have to use long-syntax bindings.
+Support for inheritance gives also an easy way to aliasing controllers, so you do not have to use long-syntax bindings.
 
 If you have a binding like this:
 
