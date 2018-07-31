@@ -1,11 +1,12 @@
 A controller can inherit from other controllers, to extend or override their functionality:
 
 ```js
-excellent.addController('myController', function(/* ctrl */) {
-    this.onInit = function() {
+app.addController('myController', function(/* ctrl */) {
 
-        // optional dependency diagnostics:
-        this.depends(['anotherController']);
+    // optional dependency diagnostics:
+    this.depends(['anotherController']);
+
+    this.onInit = function() {
 
         var extCtrl = this.extend('anotherController'); // extending controller
         // extCtrl = new controller created, or an existing one
@@ -19,13 +20,13 @@ A controller can extend any number of controllers this way, either by calling `e
 or by passing it multiple controllers at once:
 
 ```js
-excellent.addController('myController', function(/* ctrl */) {
+app.addController('myController', function(/* ctrl */) {
+
+    // optional dependency diagnostics:
+    this.depends(['ctrlName1, ctrlName2', 'ctrlName3']);
+
     this.onInit = function() {
-
-        // optional dependency diagnostics:
-        this.depends(['ctrlName1, ctrlName2', 'ctrlName3']);
-
-        
+       
         // extending multiple controllers with a single call:
         var extCtrls = this.extend(['ctrlName1, ctrlName2', 'ctrlName3']);
 
