@@ -7,10 +7,8 @@ an alias, by adding attribute `e-root` to your `HTML` tag:
 
 Then you can use `alternativeName` everywhere in your application, in addition to `excellent`.
 
-<br/>
-
-**WARNING:** It is strongly advised however, that within [Services] and [Modules] you always use `excellent`,
-or else you will make them non-reusable outside of your application.
+**WARNING:** Within [Services] and [Modules] you should always use `excellent`, or else you will
+make them non-reusable outside of your application.
 
 [Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
