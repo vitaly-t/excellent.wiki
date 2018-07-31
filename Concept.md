@@ -28,19 +28,19 @@ creation of simpler and more reusable controllers:
 
 For more on reusability of controllers, see [Modules](https://github.com/vitaly-t/excellent/wiki/Modules) and [Inheritance](https://github.com/vitaly-t/excellent/wiki/Inheritance).
 
-## Rationale
+## No Model Binding
 
-Large UI frameworks are known to rely on data binding for data watching, exchange and parameterization, which often creates issues with performance, along with HTML full of custom attributes that use complex syntax.
+Large UI frameworks are known to rely on model binding, to watch and react to data changes, and for parameterization, which often creates issues with performance, along with HTML full of custom attributes that use complex syntax.
 
-This library's intent is to keep you away from all that, offering you the following instead:
+This library keeps you away from that, offering the following instead:
 
-* You only use attribute `e-bind`, set to the names of controllers that modify it.
+* You only use attribute `e-bind`, assigned set to the names of controllers.
 * Each controller is given direct access to its DOM element, to modify it freely.
-* Controllers communicate with each other directly, no need for data binding.
+* Controllers communicate with each other directly, so no need for model binding.
 
 ## Reusability
 
-This library can be used with any other framework side-by-side, without conflicts.
+This library can be used along with any other framework, side-by-side, without conflicts.
 
 This means you can create whole libraries of reusable components that you can easily integrate
 into any existing project, a since all your code here works directly with DOM, they will just work,
