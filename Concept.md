@@ -28,9 +28,9 @@ creation of simpler and more reusable controllers:
 
 For more on reusability of controllers, see [Modules](https://github.com/vitaly-t/excellent/wiki/Modules) and [Inheritance](https://github.com/vitaly-t/excellent/wiki/Inheritance).
 
-## No Model Binding
+## No Model Bindings
 
-Large UI frameworks are known to rely on model binding, to watch and react to data changes, and for parameterization, which often creates issues with performance, along with HTML full of custom attributes that use complex syntax.
+Large UI frameworks are known to rely on model bindings, to watch and react to data changes, and for parameterization, which often creates issues with performance, along with HTML full of custom attributes that use complex syntax.
 
 This library keeps you away from that, offering the following instead:
 
