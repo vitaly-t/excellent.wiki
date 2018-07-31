@@ -10,7 +10,7 @@ However, within your app you can create an alias, by adding attribute `e-root` t
 
 Then you can use `alternativeName` everywhere in your application, in addition to `excellent`.
 
-It is strongly advised however, that you do not use it within [Services] or [Modules],
+**WARNING:** It is strongly advised however, that you do not use it within [Services] or [Modules],
 as it will make them non-reusable outside of your application.
 
 [Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
