@@ -15,6 +15,7 @@ This library adds 5 methods to search through <i>controlled elements</i>, using 
 
 Each of the above methods will skip uninitialized controllers, so should be used after initialization.
 
+**example**
 ```js
 excellent.addController('myController', function(ctrl) {
     // ctrl = this
