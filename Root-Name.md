@@ -12,8 +12,8 @@ Then you can use `alternativeName` everywhere in your application, in addition t
 
 <br/>
 
-**WARNING:** It is strongly advised however, that you do not use it within [Services] or [Modules],
-as it will make them non-reusable outside of your application.
+**WARNING:** It is strongly advised however, that within [Services] and [Modules] you always use `excellent`,
+or else you will make them non-reusable outside of your application.
 
 [Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
