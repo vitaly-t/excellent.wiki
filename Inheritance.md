@@ -78,7 +78,7 @@ function addAlias(name, bindings) {
 }
 ```
 
-And then use it in your code:
+And then you can create an alias with a single line:
 
 ```js
 addAlias('aliasName', ['ctrl1', 'ctrl2', ...]);
