@@ -34,7 +34,7 @@ Large UI frameworks are known to rely on model bindings, to watch and react to d
 
 This library keeps you away from that, offering the following instead:
 
-* You only use attribute `e-bind`, assigned set to the names of controllers.
+* You only use attribute `e-bind`, assigned to the names of controllers.
 * Each controller is given direct access to its DOM element, to modify it freely.
 * Controllers communicate with each other directly, so no need for model binding.
 
