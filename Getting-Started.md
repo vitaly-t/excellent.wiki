@@ -21,6 +21,7 @@ The best way to learn is always by looking at some working examples, so here the
 | Using [Modules] and [Services] | [open](http://plnkr.co/edit/xAOAb6SSDqyfrPktKHPp?p=preview)
 | Communication between controllers and the app | [open](http://plnkr.co/edit/8QpV8UgJ2tpfsueZYpfU?p=preview)
 | Complex demo with many features used | [open](http://plnkr.co/edit/Facol7fPl3U30AZpzxNA?p=preview)
+| Dynamic module loading | [open](http://plnkr.co/edit/M8QI6zFMtHqkL9tbtvh3?p=preview)
 
 Please let me know if I'm still missing something in the examples, and I will add it ;)
 
