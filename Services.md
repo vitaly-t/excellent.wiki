@@ -25,7 +25,7 @@ A service simply shares its functionality within your app.
 })(excellent);
 ```
 
-Controllers and modules can access it via `excellent.services.myService` at any point.
+Controllers, modules, and other services can access it via `excellent.services.myService` at any point.
 
 **Example**
 
