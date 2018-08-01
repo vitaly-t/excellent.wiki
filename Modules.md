@@ -1,4 +1,4 @@
-Modules extend on the concept of reusable controllers, towards easy public distribution.
+A module is simply a namespace of controllers, easy to reuse and distribute.
 
 ```js
 (function (e) {
