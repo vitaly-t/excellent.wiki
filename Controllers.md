@@ -5,7 +5,7 @@ Controller refers to a function that implements it, as it controls the DOM eleme
 A controller's lifespan consists of three stages:
 
 ```js
-excellent.addController('myController', function(/* ctrl */) {
+excellent.addController('myController', function(ctrl) {
 
     /*
        STAGE-1: Construction
