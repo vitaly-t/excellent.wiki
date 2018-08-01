@@ -4,23 +4,28 @@ A module is simply a namespace of controllers, easy to reuse and distribute.
 (function (e) {
     'use strict';
 
-    function myModule(/* self */) {
+    function myModule(self) {
         /*
         * this = self
         *
-        * And you can access services here via `e.services`
+        * We initialize the module's namespace here,
+        * with reusable controller functions.
         * */
 
-        this.movable = function (/* ctrl */) {
-            // makes the element movable
+        this.movable = function (ctrl) {
+            // this = ctrl
+
+            // this controller makes the element movable
         };
 
         this.effects = {
-            fadeIn: function (/* ctrl */) {
-                // Fades in the element when shown
+            // with modules, we can use sub-namespaces of any depth
+
+            fadeIn: function (ctrl) {
+                // This controller fades in the element when shown
             },
-            fadeOut: function (/* ctrl */) {
-                // Fades out the element when hiding
+            fadeOut: function (ctrl) {
+                // This controller fades out the element when hiding
             }
         };
     }
