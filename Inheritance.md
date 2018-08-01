@@ -71,9 +71,9 @@ See also [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
 You can even take it a notch further, and implement something like this:
 
 ```js
-function addAlias(name, bindings) {
+function addAlias(name, controllers) {
     app.addController(name, function() {
-        this.onInit = this.extend.bind(this, bindings);
+        this.onInit = this.extend.bind(this, controllers);
     });
 }
 ```
