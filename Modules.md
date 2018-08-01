@@ -44,7 +44,11 @@ An application that includes such module can use its controllers by their full n
 
 You can also use modules for non-reusable components, splitting the logic of your application.
 
-See also: [Services] and [Inheritance].
+See also:
+
+* [Services]
+* [Inheritance]
+* Method [addModule](file:///D:/NodeJS/excellent/API/ERoot.html#addModule)
 
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
 [Inheritance]:https://github.com/vitaly-t/excellent/wiki/Inheritance
