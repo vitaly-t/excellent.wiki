@@ -1,4 +1,4 @@
-<a href="Getting-Started"><img align="right" width="110" height="100" src="https://github.com/vitaly-t/excellent/blob/master/.github/images/release.png"></a>
+<a href="Getting-Started"><img align="right" width="110" height="105" src="https://github.com/vitaly-t/excellent/blob/master/.github/images/release_button.png"></a>
 
 I recommend starting with the short [Concept] behind this project.
 
