@@ -1,4 +1,4 @@
-A module is simply a namespace of controllers, easy to reuse and distribute.
+A module is simply an isolated namespace of controllers, easy to reuse and distribute.
 
 ```js
 (function (e) {
