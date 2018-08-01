@@ -39,7 +39,11 @@ excellent.addController('myController', function() {
 });
 ```
 
-See also: [Modules] and [Inheritance].
+See also:
+
+* [Modules]
+* [Inheritance]
+* Method [addService](https://vitaly-t.github.io/excellent/ERoot.html#addService)
 
 [Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
 [Inheritance]:https://github.com/vitaly-t/excellent/wiki/Inheritance
