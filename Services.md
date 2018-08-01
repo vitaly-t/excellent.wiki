@@ -4,7 +4,7 @@ A service simply shares its functionality within your app.
 (function (e) {
     'use strict';
 
-    function myService(/* self */) {
+    function myService(self) {
        // this = self;
 
         this.getMessage = function () {
