@@ -84,3 +84,8 @@ And then you can create an alias with a single line:
 addAlias('aliasName', ['ctrl1', 'ctrl2', ...]);
 ```
 [extend]:https://vitaly-t.github.io/excellent/EController.html#extend
+
+See methods [extend] and [depends].
+
+[extend]:https://vitaly-t.github.io/excellent/EController.html#extend
+[depends]:https://vitaly-t.github.io/excellent/EController.html#depends
