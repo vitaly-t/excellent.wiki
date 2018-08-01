@@ -33,3 +33,8 @@ excellent.addController('myController', function(ctrl) {
 
 });
 ```
+
+See events [onInit] and [onDestroy].
+
+[onInit]:https://vitaly-t.github.io/excellent/EController.html#.event:onInit
+[onDestroy]:https://vitaly-t.github.io/excellent/EController.html#.event:onDestroy
