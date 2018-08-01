@@ -9,7 +9,7 @@ A service simply shares its functionality within your app.
          * this = self;
          *
          * We initialize the service by declaring
-         * all the method it implements.
+         * all the methods it implements.
          */
 
         this.getMessage = function () {
