@@ -17,7 +17,7 @@ excellent.addController('myController', function(/* ctrl */) {
     this.onInit = function() {
     /*
         STAGE-2: Initialization. At this point all controllers have finished their
-                 initialization, and ready communicate with each other.
+                 initialization, and ready to communicate with each other.
                     
         In short, at this point you have access to 100% of the API:
         run search methods, extend other controlers, bind to dynamic elements, etc.
