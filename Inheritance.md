@@ -1,7 +1,7 @@
 A controller can inherit from other controllers, to extend or override their functionality:
 
 ```js
-app.addController('myController', function(/* ctrl */) {
+app.addController('myController', function(ctrl) {
 
     // optional dependency diagnostics:
     this.depends(['anotherController']);
@@ -20,7 +20,7 @@ A controller can extend any number of controllers this way, either by calling `e
 or by passing it multiple controllers at once:
 
 ```js
-app.addController('myController', function(/* ctrl */) {
+app.addController('myController', function(ctrl) {
 
     // optional dependency diagnostics:
     this.depends(['ctrlName1, ctrlName2', 'ctrlName3']);
@@ -51,7 +51,7 @@ If you have a binding like this:
 You can simply alias it with another controller:
 
 ```js
-app.addController('autoForm', function() {
+app.addController('autoForm', function(ctrl) {
     this.onInit = function() {
         this.extend(['autoSubmitForm', 'module1.autoValidate', 'module2.warnOnClick']);
     };
