@@ -39,4 +39,7 @@ excellent.addController('myController', function() {
 });
 ```
 
-See also: [Modules](https://github.com/vitaly-t/excellent/wiki/Modules).
+See also: [Modules] and [Inheritance].
+
+[Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
+[Inheritance]:https://github.com/vitaly-t/excellent/wiki/Inheritance
