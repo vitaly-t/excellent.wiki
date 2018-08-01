@@ -16,7 +16,7 @@ app.addController('myController', function(ctrl) {
 });
 ```
 
-A controller can extend any number of controllers this way, either by calling `extend` multiple times,
+A controller can extend any number of controllers this way, either by calling [extend] multiple times,
 or by passing it multiple controllers at once:
 
 ```js
@@ -83,3 +83,4 @@ And then you can create an alias with a single line:
 ```js
 addAlias('aliasName', ['ctrl1', 'ctrl2', ...]);
 ```
+[extend]:https://vitaly-t.github.io/excellent/EController.html#extend
