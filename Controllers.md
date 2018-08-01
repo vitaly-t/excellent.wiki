@@ -34,7 +34,12 @@ excellent.addController('myController', function(ctrl) {
 });
 ```
 
-See events [onInit] and [onDestroy].
+See the API:
+
+* [addController]
+* [onInit]
+* [onDestroy]
 
 [onInit]:https://vitaly-t.github.io/excellent/EController.html#.event:onInit
 [onDestroy]:https://vitaly-t.github.io/excellent/EController.html#.event:onDestroy
+[addController]:https://vitaly-t.github.io/excellent/EController.html#addController
