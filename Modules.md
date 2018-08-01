@@ -6,11 +6,11 @@ A module is simply a namespace of controllers, easy to reuse and distribute.
 
     function myModule(self) {
         /*
-        * this = self
-        *
-        * We initialize the module's namespace here,
-        * with reusable controller functions.
-        * */
+         * this = self
+         *
+         * We initialize the module's namespace here,
+         * with reusable controller functions.
+         */
 
         this.movable = function (ctrl) {
             // this = ctrl
