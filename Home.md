@@ -4,7 +4,7 @@ But if you want, you can skip it, and jump right into [Getting Started](https://
 
 ### API
 
-There will be a proper [online API documentation] later on, based on `jsdoc` comments in the code, but for now it is quite basic.
+[Online API documentation] is now available, based on `jsdoc` comments in the code, which I am continuously improving.
 
 ### Compatibility
 
