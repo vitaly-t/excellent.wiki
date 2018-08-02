@@ -42,4 +42,4 @@ See the API:
 
 [onInit]:https://vitaly-t.github.io/excellent/EController.html#.event:onInit
 [onDestroy]:https://vitaly-t.github.io/excellent/EController.html#.event:onDestroy
-[addController]:https://vitaly-t.github.io/excellent/EController.html#addController
+[addController]:https://vitaly-t.github.io/excellent/ERoot.html#addController
