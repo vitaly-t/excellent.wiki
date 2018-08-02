@@ -23,7 +23,7 @@ The best way to learn is always by looking at some working examples, so here the
 | Complex demo with many features used | [open](http://plnkr.co/edit/Facol7fPl3U30AZpzxNA?p=preview)
 | Dynamic module loading | [open](http://plnkr.co/edit/M8QI6zFMtHqkL9tbtvh3?p=preview)
 | Performance + stress test: heavy controller inter-communication | [open](http://plnkr.co/edit/Q1SmfYWwxXBvFlN2Gsks?p=preview)
-| Dynamically loaded views: | [open](http://plnkr.co/edit/73WbaTZ7nX9jQLeVmSon?p=preview)
+| Dynamically loaded views | [open](http://plnkr.co/edit/73WbaTZ7nX9jQLeVmSon?p=preview)
 
 Please let me know if I'm still missing something in the examples, and I will add it ;)
 
