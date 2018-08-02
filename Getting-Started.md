@@ -10,6 +10,8 @@ Use `src/excellent.js` in your app for debugging, and `src/excellent.min.js` for
 
 The best way to learn is always by looking at some working examples, so here they are.
 
+The examples start with the simplest ones at the top, to the most interesting at the bottom.
+
 | Examples        | Plunker      
 | :------------- |:-------------:
 | A static controller that changes some text styles      | [open](http://plnkr.co/edit/6kj2uyQmhcWqWzIfz0CA?p=preview)
