@@ -1,4 +1,4 @@
-The examples start with the simplest ones at the top, to the most interesting ones at the bottom.
+The examples below are ordered by increasing complexity.
 
 | Examples        | Plunker      
 | :------------- |:-------------:
