@@ -8,4 +8,4 @@ Use `src/excellent.js` in your app for debugging, and `src/excellent.min.js` for
 
 # Usage
 
-The best way to learn is by looking at [working code examples](./Examples).
+The best way to learn is by looking at [working code examples](./Examples), starting with the simplest ones at the top, and progressing to more interesting ones at the bottom.
