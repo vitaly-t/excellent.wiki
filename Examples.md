@@ -15,7 +15,7 @@ The examples below are ordered by increasing complexity.
 | Performance + stress test: heavy controller inter-communication | [open](http://plnkr.co/edit/Q1SmfYWwxXBvFlN2Gsks?p=preview)
 | Dynamically loaded views | [open](http://plnkr.co/edit/73WbaTZ7nX9jQLeVmSon?p=preview)
 
-Please let me know if you need more specific examples, and I will add those ;)
+Please let me know if you need more specific examples, and I will add those :wink:
 
 [Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
