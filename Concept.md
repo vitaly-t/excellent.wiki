@@ -3,9 +3,10 @@ This library compliments direct work with DOM elements, adding only the most bas
 At its very core sits the notion of a `controller`, which is a function linked to a DOM element, giving you a level of control and isolation that's typical for reusable components:
 
 ```html
-<div e-bind="myController">  <!-- data-e-bind is also supported as secondary -->
+<div e-bind="myController">
 ```
-> :information_source: <i>Such an element is then often referred to in this library as `controlled element`.</i>
+> :information_source: <i>Such an element is then often referred to in this library as `controlled element`.
+And for compliance with `data-` attributes, you can also use `data-e-bind`, as a secondary syntax.
 
 In order to become accessible, each controller needs to be registered:
 ```js
