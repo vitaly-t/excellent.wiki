@@ -2,8 +2,8 @@ The examples below are ordered by increasing complexity.
 
 | Examples        | Plunker      
 | :------------- |:-------------:
-| A static controller that changes some text styles      | [open](http://plnkr.co/edit/6kj2uyQmhcWqWzIfz0CA?p=preview)
-| Adding alias `app` to `excellent` as the root name (see [Root Name])      | [open](http://plnkr.co/edit/vWG925FO0EBRRJvKNO9Z?p=preview)
+| A basic element change by a controller | [open](http://plnkr.co/edit/6kj2uyQmhcWqWzIfz0CA?p=preview)
+| Testing lifespan events of a controller | [open](http://plnkr.co/edit/vWG925FO0EBRRJvKNO9Z?p=preview)
 | Two controllers used for the same element | [open](http://plnkr.co/edit/CIFsdcom7ufylSRRZflk?p=preview)
 | Derivation / Inheritance of controllers (see [Inheritance]) | [open](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview) 
 | Generating simple/static elements | [open](http://plnkr.co/edit/IBdNp749POjJoRjG5JeJ?p=preview)
