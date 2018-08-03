@@ -1,4 +1,4 @@
-This library's root interface is exposed via global variable `excellent`, for which you can create
+This library's [root interface] is exposed via global variable `excellent`, for which you can create
 an alias, by adding attribute `e-root` / `data-e-root` to your `HTML` tag:
 
 ```html
@@ -12,3 +12,4 @@ make them non-reusable outside of your application.
 
 [Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
+[root interface]:https://vitaly-t.github.io/excellent/ERoot.html
