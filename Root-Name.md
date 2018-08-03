@@ -1,12 +1,9 @@
 This library's root interface is exposed via global variable `excellent`, for which you can create
-an alias, by adding attribute `e-root` to your `HTML` tag:
+an alias, by adding attribute `e-root` / `data-e-root` to your `HTML` tag:
 
 ```html
 <html e-root="alternativeName">
 ```
-
-> :information_source: <i>For general compliance with `data-` attributes, you can also use `data-e-root`,
-as a secondary syntax.
 
 Then you can use `alternativeName` everywhere in your application, in addition to `excellent`.
 
