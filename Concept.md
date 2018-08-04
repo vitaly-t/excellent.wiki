@@ -37,7 +37,7 @@ right out of the box. See also [Modules](https://github.com/vitaly-t/excellent/w
 
 If you like the overall idea so far, then let's move on to [Getting Started](https://github.com/vitaly-t/excellent/wiki/Getting-Started) ;)
 
-## No Model Bindings
+## Simplicity
 
 Large UI frameworks are known to rely on model bindings, to watch and react to data changes, and for parameterization, which often creates issues with performance, along with HTML full of custom attributes that use complex syntax.
 
