@@ -1,3 +1,5 @@
+**example:**
+
 ```js
 excellent.addController('myController', function(ctrl) {
 
@@ -10,8 +12,6 @@ excellent.addController('myController', function(ctrl) {
             c.myMethod();
         });
 
-        // And to find all controllers in the document, you can use:
-        // excellent.find(ctrlName)
     };
 
 });
