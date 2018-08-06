@@ -17,6 +17,6 @@ excellent.addController('myController', function(ctrl) {
 });
 ```
 
-See also: [Navigation].
+For various methods of searching for controllers, see [Navigation].
 
 [Navigation]:https://github.com/vitaly-t/excellent/wiki/Navigation
