@@ -5,7 +5,8 @@ Since this library is all about direct DOM usage, you have all your standard sea
 * Methods on the document level, like `document.querySelectorAll(selectors)`, etc.
 * Methods on the element level inside controllers, via `this.node` property.
 
-This library adds 4 methods to search specifically for controllers:
+This library adds 4 methods to search specifically for controllers, which is what you will need
+most of the time:
 
 * [Root->find(ctrlName)](https://vitaly-t.github.io/excellent/ERoot.html#find)
 * [Root->findOne(ctrlName)](https://vitaly-t.github.io/excellent/ERoot.html#findOne)
