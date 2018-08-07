@@ -39,7 +39,7 @@ If you like the overall idea so far, then let's move on to [Getting Started](htt
 
 ## Performance
 
-What makes this library incredibly fast and scalable - see the [Performance] page.
+What makes this library very fast and scalable - see the [Performance] page.
 
 ## Simplicity
 
