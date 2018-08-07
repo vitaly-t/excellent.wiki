@@ -19,7 +19,7 @@ A module is an isolated namespace of controllers, to simplify reuse and distribu
         };
 
         this.effects = {
-            // with modules, we can use sub-namespaces of any depth
+            // within modules, we can use sub-namespaces of any depth
 
             fadeIn: function (ctrl) {
                 // This controller fades in the element when shown
