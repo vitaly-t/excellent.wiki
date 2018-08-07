@@ -27,3 +27,4 @@ to be written.
 
 [ERoot.find](https://vitaly-t.github.io/excellent/ERoot.html#find)
 [ERoot.findOne](https://vitaly-t.github.io/excellent/ERoot.html#findOne)
+[node](https://vitaly-t.github.io/excellent/EController.html#node)
