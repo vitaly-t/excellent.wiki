@@ -7,7 +7,7 @@ $ npm install excellent.js
 Use `src/excellent.js` in your app for debugging, and `src/excellent.min.js` for distribution.
 
 The distribution also includes `src/excellent.d.ts`, for TypeScript fans, and while the declarations are complete,
-exports/modulation may need some tweaking for importing into a web app. PR-s are welcome to finalize this ;)
+exports/modulation may need some tweaking for importing into a web app. A PR to finalize this is very welcome ;)
 
 # Usage
 
