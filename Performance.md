@@ -1,1 +1,29 @@
 What does make this library stand out in terms of the performance?
+
+### Direct References 
+
+Rather than searching for elements in the DOM, this framework gives you controllers, each has property [node] -
+the element represented by the controller. And when multiple controllers are assigned to the same element,
+they are all listed within `node.controllers` object.
+
+So, the controller never needs to search for its own element or for other controllers attached to the element.
+
+### Direct Communications
+
+In your app you have controllers communicating with each other directly. You would locate the controller you want,
+using methods explained in the next section, and simply make the direct JavaScript call, as the controller type
+is always known.
+
+So, there is nothing heavy in between - no data watching, no parsing, no evaluation, it's just plain direct method call.
+
+### Instant Global Search
+
+Most of the content in a web app is presented either by unique controllers, or unique groups of controllers. In those cases you can use global methods for searching a controller - [ERoot.find] and [ERoot.findOne]. Those methods use
+global map of name-to-controller, so they do not execute any search, they simply return instant result every time.
+
+### Optimized Bindings
+
+to be written.
+
+[ERoot.find](https://vitaly-t.github.io/excellent/ERoot.html#find)
+[ERoot.findOne](https://vitaly-t.github.io/excellent/ERoot.html#findOne)
