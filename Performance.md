@@ -7,7 +7,7 @@ the element represented by the controller. And when multiple controllers are ass
 they are all listed within [node.controllers] object.
 
 So, a controller never needs to search for its own element or for other controllers attached to the same element,
-they are always available directly.
+as they are always available directly.
 
 ### Direct Communications
 
