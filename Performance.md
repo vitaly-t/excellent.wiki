@@ -44,7 +44,7 @@ so they do not create unnecessary load on the browser.
 In the end of the day, you get to work with DOM directly, because this is what this framework embraces.
 
 And when you generate some DOM content as a string, with controller references, put it into `node.innerHTML`,
-and trigger the binding, you get the fastest element-to-controller binding that's theoretically possible.
+and trigger the binding, you will get the fastest element-to-controller binding possible.
 
 [node]:https://vitaly-t.github.io/excellent/EController.html#node
 [node.controllers]:https://vitaly-t.github.io/excellent/ControlledElement.html#controllers
