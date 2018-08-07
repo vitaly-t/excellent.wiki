@@ -14,7 +14,8 @@ In your app you have controllers communicating with each other directly. You wou
 using methods explained in the next section, and simply make the direct JavaScript call, as the controller type
 is always known.
 
-So, there is nothing heavy in between - no data watching, no parsing, no evaluation, it's just plain direct method call.
+So, there is nothing heavy in between - no data watching, no parsing, no evaluation, it's just plain direct method call,
+whether you are initializing the controller, or changing its state later.
 
 ### Instant Global Search
 
