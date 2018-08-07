@@ -33,6 +33,13 @@ to the maximum. It makes sure that in an app that spawns a lot of dynamic conten
 will result in an absolute minimum of DOM usage. It protects against many concurrent requests to update bindings,
 so they do not create unnecessary load on the browser.
 
+### The Bottom Line
+
+In the end of the day, you get to work with DOM directly, because this is what this framework embraces.
+
+And when you generate some DOM content as a string, with controller references, put it into `node.innerHTML`,
+and trigger the binding, you get the fastest element-to-controller binding that's theoretically possible.
+
 [node]:https://vitaly-t.github.io/excellent/EController.html#node
 [node.controllers]:https://vitaly-t.github.io/excellent/ControlledElement.html#controllers
 [ERoot.find]:https://vitaly-t.github.io/excellent/ERoot.html#find
