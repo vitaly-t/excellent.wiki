@@ -4,7 +4,7 @@ What does make this library stand out in terms of performance?
 
 Rather than searching for elements in the DOM, this framework gives you controllers, each has property [node] -
 the element represented by the controller. And when multiple controllers are assigned to the same element,
-they are all listed within `node.controllers` object.
+they are all listed within [node.controllers] object.
 
 So, a controller never needs to search for its own element or for other controllers attached to the same element.
 
@@ -33,6 +33,7 @@ will result in an absolute minimum of DOM usage. It protects against many concur
 so they do not create unnecessary load on the browser.
 
 [node]:https://vitaly-t.github.io/excellent/EController.html#node
+[node.controllers]:https://vitaly-t.github.io/excellent/ControlledElement.html#controllers
 [ERoot.find]:https://vitaly-t.github.io/excellent/ERoot.html#find
 [ERoot.findOne]:https://vitaly-t.github.io/excellent/ERoot.html#findOne
 [EController.find]:https://vitaly-t.github.io/excellent/EController.html#find
