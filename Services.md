@@ -1,4 +1,4 @@
-A service simply shares its functionality within your app.
+A service simply shares its functionality with your app.
 
 ```js
 (function (e) {
