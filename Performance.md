@@ -29,7 +29,10 @@ of the element attached to the controller, thus reducing the iteration.
 
 to be written.
 
+[node]:https://vitaly-t.github.io/excellent/EController.html#node
 [ERoot.find]:https://vitaly-t.github.io/excellent/ERoot.html#find
 [ERoot.findOne]:https://vitaly-t.github.io/excellent/ERoot.html#findOne
-[node]:https://vitaly-t.github.io/excellent/EController.html#node
+[EController.find]:https://vitaly-t.github.io/excellent/EController.html#find
+[EController.findOne]:https://vitaly-t.github.io/excellent/EController.html#findOne
+
 
