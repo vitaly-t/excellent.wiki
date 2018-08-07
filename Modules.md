@@ -4,9 +4,9 @@ A module is an isolated namespace of controllers, to simplify reuse and distribu
 (function (e) {
     'use strict';
 
-    function myModule(self) {
+    function myModule(scope) {
         /*
-         * this = self
+         * this = scope
          *
          * We initialize the module's namespace here,
          * with reusable controller functions.
