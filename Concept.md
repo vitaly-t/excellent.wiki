@@ -1,4 +1,4 @@
-This library compliments direct work with DOM elements, adding only the most basic tools, to make your JavaScript code easier to manage, reuse and distribute.
+This library compliments direct work with DOM elements, adding only the most basic tools, to make your JavaScript code easier to manage, reuse and distribute, and be [very fast](https://github.com/vitaly-t/excellent/wiki/Performance).
 
 At its very core sits the notion of a `controller`, which is a function linked to a DOM element, giving you a level of control and isolation that's typical for reusable components:
 
