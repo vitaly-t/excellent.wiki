@@ -34,7 +34,7 @@ of the element attached to the controller, thus reducing the iteration.
 
 ### Optimized Bindings
 
-Dynamic _element-to-controller_ binding, represented by methods [ERoot.bind] and [EController.bind] is optimized
+Dynamic _element-to-controller_ binding, provided by methods [ERoot.bind] and [EController.bind] is optimized
 to the maximum. It makes sure that in an app that spawns a lot of dynamic content, binding new controllers
 will result in the absolute minimum of DOM usage. It protects against many concurrent requests to update bindings,
 so they do not create unnecessary load on the browser.
