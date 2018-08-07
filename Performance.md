@@ -27,12 +27,15 @@ of the element attached to the controller, thus reducing the iteration.
 
 ### Optimized Bindings
 
-to be written.
+Dynamic element-to-controller binding, represented by methods [ERoot.bind] and [EController.bind] is optimized
+to the maximum. It makes sure that in an app that spawns a lot of dynamic content, binding new controllers
+will result in an absolute minimum of DOM usage. It protects against many concurrent requests to update bindings,
+so they cannot overload the browser.
 
 [node]:https://vitaly-t.github.io/excellent/EController.html#node
 [ERoot.find]:https://vitaly-t.github.io/excellent/ERoot.html#find
 [ERoot.findOne]:https://vitaly-t.github.io/excellent/ERoot.html#findOne
 [EController.find]:https://vitaly-t.github.io/excellent/EController.html#find
 [EController.findOne]:https://vitaly-t.github.io/excellent/EController.html#findOne
-
-
+[ERoot.bind]:https://vitaly-t.github.io/excellent/ERoot.html#bind
+[EController.bind]:https://vitaly-t.github.io/excellent/EController.html#bind
