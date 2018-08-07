@@ -30,9 +30,9 @@ In an application that includes such service, controllers, modules, and other se
 **Example**
 
 ```js
-excellent.addController('myController', function() {
+excellent.addController('myController', function(ctrl) {
 
-    var srv= excellent.services.myService;
+    var srv = excellent.services.myService;
 
     var msg = srv.getMessage();
 
