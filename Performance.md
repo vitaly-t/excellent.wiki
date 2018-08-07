@@ -1,5 +1,11 @@
 What does make this library stand out in terms of performance?
 
+* [Direct References](#direct-references)
+* [Direct Communications](#direct-communications)
+* [Instant Global Search](#instant-global-search)
+* [Optimized Bindings](#optimized-bindings)
+* [The Bottom Line](#the-bottom-line)
+
 ### Direct References 
 
 Rather than searching for elements in the DOM, this framework gives you controllers, each has property [node] -
