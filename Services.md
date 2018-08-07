@@ -4,9 +4,9 @@ A service simply shares its functionality with your app.
 (function (e) {
     'use strict';
 
-    function myService(self) {
+    function myService(scope) {
         /*
-         * this = self;
+         * this = scope;
          *
          * We initialize the service by declaring
          * all the methods it implements.
