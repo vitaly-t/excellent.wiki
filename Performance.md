@@ -27,7 +27,7 @@ whether you are initializing the controller, or changing its state later.
 ### Instant Global Search
 
 Most of the content in a web app is presented either by unique controllers, or unique groups of controllers. In those cases you can use global methods for searching a controller - [ERoot.find] and [ERoot.findOne]. Those methods use a
-global map of name-to-controller, so they do not execute any search, they simply return instant result every time.
+global _name-to-controller_ map, so they do not execute any search, they simply return instant result every time.
 
 It is only when you specifically need to locate non-unique child controllers, that you would use methods [EController.find] and [EController.findOne]. And even though those do touch DOM, they only iterate through children
 of the element attached to the controller, thus reducing the iteration.
