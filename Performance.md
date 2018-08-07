@@ -1,4 +1,4 @@
-What does make this library stand out in terms of performance?
+What does make this library stand out in terms of performance? -
 
 * [Direct References](#direct-references)
 * [Direct Communications](#direct-communications)
