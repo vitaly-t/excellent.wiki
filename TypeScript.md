@@ -21,7 +21,27 @@ import {ERoot, EController} from 'excellent.js';
 
 declare const excellent: ERoot; // declare Excellent.js global variable
 
-excellent.addController('first', (ctrl: EController) => {
-    ctrl.node.innerHTML = 'hello!';
+excellent.addController('myController', (ctrl: EController) => {
+    ctrl.node.innerHTML = 'Hello World!';
 });
+```
+
+If, for example, you call such file `my_excellent_code.ts`, then you can include it into HTML like this:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="../node_modules/excellent.js/src/excellent.js"></script>
+    <script>
+        var exports = {}; // to fix issue with the global export variable
+    </script>
+    <script src="./my_excellent_code.js"></script>
+</head>
+<body>
+    <div e-bind="myController">
+    </div>
+</body>
+</html>
 ```
