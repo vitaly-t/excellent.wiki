@@ -26,7 +26,7 @@ excellent.addController('myController', (ctrl: EController) => {
 });
 ```
 
-If, for example, you call such file `my_excellent_code.ts`, then you can include it into HTML like this:
+If, for example, you name such file `my_excellent_code.ts`, then you can include it into HTML like this:
 
 ```html
 <!DOCTYPE html>
