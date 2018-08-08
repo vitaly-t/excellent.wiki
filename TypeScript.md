@@ -5,3 +5,23 @@ This library is distributed with its own TypeScript declarations in file [./src/
 Although the approach described here may be not optimal, at least it works. And if you know a better way, please let me know.
 
 Tested with TypeScript v3.0.1
+
+---
+
+Add `Excellent.js` to your project as a dependency and install it:
+
+```
+$ npm install excellent.js --save
+```
+
+The TypeScript declarations will be picked up automatically, so you can start writing code like this:
+
+```ts
+import {ERoot, EController} from 'excellent.js';
+
+declare const excellent: ERoot; // declare Excellent.js global variable
+
+excellent.addController('first', (ctrl: EController) => {
+    ctrl.node.innerHTML = 'hello!';
+});
+```
