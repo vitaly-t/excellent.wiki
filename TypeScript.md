@@ -33,7 +33,7 @@ If, for example, you name such file `excellent_code.ts`, then you can include it
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <script src="../node_modules/excellent.js/src/excellent.js"></script>
+    <script src="../node_modules/excellent.js/src/excellent.min.js"></script>
     <script>
         var exports = {}; // to fix issue with the global export variable
     </script>
