@@ -13,4 +13,4 @@ exports/modulation may need some tweaking for importing into a web app. A PR to 
 
 The best way to learn is by looking at [working code examples](./Examples), starting with the simplest ones at the top, and progressing to more interesting ones at the bottom.
 
-And if you prefer writing code in TypeScript, see the [TypeScript](https://github.com/vitaly-t/excellent/wiki/TypeScript) instructions.
+And if you prefer writing code in TypeScript, see the [TypeScript instructions](https://github.com/vitaly-t/excellent/wiki/TypeScript).
