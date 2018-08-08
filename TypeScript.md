@@ -35,7 +35,7 @@ If, for example, you name such file `excellent_code.ts`, then you can include it
     <meta charset="UTF-8">
     <script src="../node_modules/excellent.js/src/excellent.min.js"></script>
     <script>
-        var exports = {}; // to fix issue with the global export variable
+        var exports = {}; // to fix issue with the global exports variable
     </script>
     <script src="./excellent_code.js"></script>
 </head>
@@ -46,4 +46,4 @@ If, for example, you name such file `excellent_code.ts`, then you can include it
 </html>
 ```
 
-Notice a bit of a hack with declaring the global `export` variable. There must be a way to avoid it, but the author wasn't able to find it yet. If you know how to do it - please let me know.
+Notice a bit of a hack with declaring the global `exports` variable. There must be a way to avoid it, but the author wasn't able to find it yet. If you know how to do it - please let me know.
