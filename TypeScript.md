@@ -45,3 +45,5 @@ If, for example, you call such file `my_excellent_code.ts`, then you can include
 </body>
 </html>
 ```
+
+Note a bit of a hack with declaring the global `export` variable. There must be a way to avoid it, but the author wasn't able to find it yet. If you know how to do it - please let me know.
