@@ -26,7 +26,7 @@ excellent.addController('myController', (ctrl: EController) => {
 });
 ```
 
-If, for example, you name such file `my_excellent_code.ts`, then you can include it into HTML like this:
+If, for example, you name such file `excellent_code.ts`, then you can include it into HTML like this:
 
 ```html
 <!DOCTYPE html>
@@ -37,7 +37,7 @@ If, for example, you name such file `my_excellent_code.ts`, then you can include
     <script>
         var exports = {}; // to fix issue with the global export variable
     </script>
-    <script src="./my_excellent_code.js"></script>
+    <script src="./excellent_code.js"></script>
 </head>
 <body>
     <div e-bind="myController">
