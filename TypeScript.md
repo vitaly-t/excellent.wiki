@@ -11,7 +11,7 @@ Tested with TypeScript v3.0.1
 Add `Excellent.js` to your project as a dependency and install it:
 
 ```
-$ npm install excellent.js --save
+$ npm install excellent.js
 ```
 
 The TypeScript declarations will be picked up automatically, so you can start writing code like this:
