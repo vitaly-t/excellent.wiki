@@ -2,7 +2,7 @@
 
 This library is distributed with its own TypeScript declarations in file [./src/excellent.d.ts](https://github.com/vitaly-t/excellent/blob/master/src/excellent.d.ts).
 
-Although the approach described here may be not optimal, but it is very simple, with minimum configuration, and it works well. But if you know a better way, then please let me know.
+Although the approach described here may be not optimal, but it is very simple, with the minimum configuration, and it works well. But if you know a better way, then please let me know.
 
 Tested with TypeScript v3.0.1
 
