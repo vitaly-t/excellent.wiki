@@ -76,7 +76,7 @@ excellent.addService('news', (scope: NewsService) => {
 
 excellent.addController('first', (ctrl: EController) => {
     // now all our services are strictly-typed:
-    const msg = excellent.services.news.getMessage();
-    ctrl.node.innerHTML = msg;
+    const news: NewsService = excellent.services.news;
+    ctrl.node.innerHTML = news.getMessage();
 });
 ```
