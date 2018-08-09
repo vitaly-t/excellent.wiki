@@ -1,4 +1,4 @@
-DOM has evolved a lot in recent years, let's call it post-IE9 era. And many developers find inspiration playing with it directly, because well, it is quite simple, really.
+DOM has evolved a lot in recent years, let's call it post-IE9 era. And many developers find inspiration playing with it directly, because it is quite simple, really.
 
 But it usually doesn't go far beyond just playing, because in order to build something serious, the basic DOM is missing some elements essential to building a modern web application:
 
