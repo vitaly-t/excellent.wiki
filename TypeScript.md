@@ -37,6 +37,7 @@ If, for example, you name such file `excellent_code.ts`, then you can include it
     <script>
         var exports = {}; // to fix issue with the global exports variable
     </script>
+    <!-- Here we include all our transpiled files: -->
     <script src="./excellent_code.js"></script>
 </head>
 <body>
