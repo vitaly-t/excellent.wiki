@@ -6,7 +6,7 @@ Or you can skip it, and jump right into [Getting Started](https://github.com/vit
 
 ### API
 
-[Online API Documentation] is now available, based on `jsdoc` comments in the code, which I am continuously improving.
+[Online API Documentation] is available, based on `jsdoc` comments in the code, which I am improving continuously.
 
 ### Compatibility
 
