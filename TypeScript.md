@@ -47,3 +47,35 @@ If, for example, you name such file `excellent_code.ts`, then you can include it
 ```
 
 Notice a bit of a hack with declaring the global `exports` variable. There must be a way to avoid it, but the author wasn't able to find it yet. If you know how to do it - please let me know.
+
+### Strictly-typed Services
+
+Version 0.5.8 added the ability to make the `services` namespace strictly-typed:
+
+```ts
+import {ERoot, EController} from "excellent.js";
+
+// We can optionally specify a namespace with our services:
+declare const excellent: ERoot<MyServices>;
+
+// One of the services:
+interface NewsService {
+    getMessage(): string;
+}
+
+// Your namespace of all services:
+interface MyServices {
+    news: NewsService;
+}
+
+excellent.addService('news', (scope: NewsService) => {
+    scope.getMessage = function () {
+        return 'Hello World!'
+    };
+});
+
+excellent.addController('first', (ctrl: EController) => {
+    const msg = excellent.services.news.getMessage();
+    ctrl.node.innerHTML = msg;
+});
+```
