@@ -65,7 +65,8 @@ interface NewsService {
 
 // Your namespace with all services:
 interface MyServices {
-    news: NewsService;
+    readonly news: NewsService;
+    // plus other services here...
 }
 
 excellent.addService('news', (scope: NewsService) => {
