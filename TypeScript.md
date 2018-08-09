@@ -4,7 +4,7 @@ This library is distributed with its own TypeScript declarations in file [./src/
 
 Although the approach described here may be not optimal, but it is very simple, with the minimum configuration, and it works well. But if you know a better way, then please let me know.
 
-Tested with TypeScript v3.0.1
+_Tested with TypeScript v3.0.1_
 
 ---
 
