@@ -58,15 +58,15 @@ import {ERoot, EController} from "excellent.js";
 // We can optionally specify a namespace with our services:
 declare const excellent: ERoot<MyServices>;
 
-// One of the services:
-interface NewsService {
-    getMessage(): string;
-}
-
 // Your namespace with all services:
 interface MyServices {
     readonly news: NewsService;
-    // plus other services here...
+    // plus any other services here...
+}
+
+// One of the services:
+interface NewsService {
+    getMessage(): string;
 }
 
 excellent.addService('news', (scope: NewsService) => {
