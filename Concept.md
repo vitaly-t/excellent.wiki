@@ -16,7 +16,7 @@ go an extra mile either shadowing DOM or minimizing interaction with it otherwis
 
 This library compliments direct work with DOM elements, while offering the fundamental set of tools, the necessary minimum to solve all of the issues listed above. And it makes sure that your work with DOM is as fast as it can be (see the [Performance](https://github.com/vitaly-t/excellent/wiki/Performance) considerations).
 
-At its very core sits the notion of a `controller`, which is a function linked to a DOM element, giving you a level of control and isolation that's typical for reusable components:
+At the very core of this library sits the notion of a `controller`, which is a function linked to a DOM element, giving you a level of control and isolation that's typical for reusable components:
 
 ```html
 <div e-bind="myController">
