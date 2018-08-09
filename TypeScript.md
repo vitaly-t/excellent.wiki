@@ -63,7 +63,7 @@ interface NewsService {
     getMessage(): string;
 }
 
-// Your namespace of all services:
+// Your namespace with all services:
 interface MyServices {
     news: NewsService;
 }
