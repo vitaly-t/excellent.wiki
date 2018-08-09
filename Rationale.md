@@ -51,7 +51,7 @@ This means you can create whole libraries of reusable components or widgets that
 into any existing project, a since all your code here works directly with DOM, they will just work,
 right out of the box. See also [Modules](https://github.com/vitaly-t/excellent/wiki/Modules) and [Inheritance](https://github.com/vitaly-t/excellent/wiki/Inheritance).
 
-If you like the overall idea so far, then let's move on to [Getting Started](https://github.com/vitaly-t/excellent/wiki/Getting-Started) ;)
+If you like the overall idea so far, then let's jump into [Getting Started](https://github.com/vitaly-t/excellent/wiki/Getting-Started) ;)
 
 ## Performance
 
