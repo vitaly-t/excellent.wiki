@@ -1,4 +1,21 @@
-This library compliments direct work with DOM elements, adding only the most basic tools, to make your JavaScript code easier to manage, reuse and distribute, and to be [very fast](https://github.com/vitaly-t/excellent/wiki/Performance).
+DOM has evolved a lot in recent years, let's call it post-IE9 era. And many developers find inspiration playing with it directly, because well, it is quite simple, really.
+
+But it usually doesn't go far beyond just playing, because in order to build something serious, the basic DOM is missing some elements essential to building a modern web application:
+
+* A way to abstract a piece of code into a component
+* A way for one component to extend functionality of another
+* A way to modulate components, to avoid naming conflicts
+* A way to link an abstract component to a DOM element
+* A way for components to communicate with each other
+* A way for components to support the notion of lifespan
+
+Those are just at the top of the list. And to make matters worse, raw DOM is quite slow. That's why UI frameworks
+go an extra mile either shadowing DOM or minimizing interaction with it otherwise.
+
+---
+
+This library compliments direct work with DOM elements, while offering the fundamental set of tools - the necessary minimum to solve all of the issues listed above. And it makes sure that your work with DOM is as fast as it can be,
+see the [Performance](https://github.com/vitaly-t/excellent/wiki/Performance) considerations.
 
 At its very core sits the notion of a `controller`, which is a function linked to a DOM element, giving you a level of control and isolation that's typical for reusable components:
 
