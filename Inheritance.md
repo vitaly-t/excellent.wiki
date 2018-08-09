@@ -35,9 +35,6 @@ app.addController('myController', function(ctrl) {
 });
 ```
 
-This also allows for dynamic type mutations. A controller can decide at run-time what controllers it wants to extend,
-and since the extended controllers can do the same, the final type can thus evolve into anything.
-
 Optional dependency diagnostics is mainly useful when controller dynamically generates
 <i>controlled elements</i>, i.e. the dependency is dynamic, and not just through inheritance.
 
