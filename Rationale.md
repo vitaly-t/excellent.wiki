@@ -53,10 +53,6 @@ right out of the box. See also [Modules](https://github.com/vitaly-t/excellent/w
 
 If you like the overall idea so far, then let's jump into [Getting Started](https://github.com/vitaly-t/excellent/wiki/Getting-Started) ;)
 
-## Performance
-
-What makes this library very fast and scalable - see the [Performance] page.
-
 ## Simplicity
 
 Large UI frameworks are known to rely on model bindings, to watch and react to data changes, and for parameterization, which often creates issues with performance, along with HTML full of custom attributes that use complex syntax.
