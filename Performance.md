@@ -45,6 +45,8 @@ In the end of the day, you get to work with DOM directly, because this is what t
 And when you generate some DOM content as a string, with controller references, put it into `node.innerHTML`,
 and trigger the binding, you will get the fastest _element-to-controller_ binding possible.
 
+This makes it your typical rendering performance irrelevant, because with this library, it is fully in your hands how you decide to feed HTML into the DOM, and what pre-processing you will choose to do.
+
 [node]:https://vitaly-t.github.io/excellent/EController.html#node
 [node.controllers]:https://vitaly-t.github.io/excellent/ControlledElement.html#controllers
 [ERoot.find]:https://vitaly-t.github.io/excellent/ERoot.html#find
