@@ -43,7 +43,7 @@ so they do not create unnecessary load on the browser.
 
 In the end of the day, you get to work with DOM directly, because this is what this framework embraces.
 And when you generate a DOM content string, with controller references, put it into `innerHTML`,
-and trigger the binding, you will get the fastest _element-to-controller_ binding possible.
+and call [bind], you will get the fastest _element-to-controller_ binding possible.
 
 And on the subject of rendering performance, it becomes irrelevant, as it is fully in your hands how you decide to feed HTML into the DOM, and what pre-processing, if any, you will choose to do.
 
@@ -55,3 +55,4 @@ And on the subject of rendering performance, it becomes irrelevant, as it is ful
 [EController.findOne]:https://vitaly-t.github.io/excellent/EController.html#findOne
 [ERoot.bind]:https://vitaly-t.github.io/excellent/ERoot.html#bind
 [EController.bind]:https://vitaly-t.github.io/excellent/EController.html#bind
+[bind]:https://vitaly-t.github.io/excellent/EController.html#bind
