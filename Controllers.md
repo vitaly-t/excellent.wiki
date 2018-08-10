@@ -8,10 +8,10 @@ A controller's lifespan consists of four stages:
 excellent.addController('myController', function(ctrl) {
 
     /*
-       STAGE-1: Construction
-       - you can modify the element, via this.node
-       - you can use services, via excellent.services
-       - you can set up all the event handlers that you need
+        STAGE-1: Construction
+                 - you can modify the element, via this.node
+                 - you can use services, via excellent.services
+                 - you can set up all the event handlers that you need
     */
 
     this.onInit = function() {
