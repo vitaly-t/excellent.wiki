@@ -17,7 +17,7 @@ excellent.addController('myController', function(ctrl) {
     this.onInit = function() {
     /*
         STAGE-2: Initialization:
-                 - explicitly-bound controllers are ready for communications
+                 - explicitly-bound controllers are ready to communicate
                  - can extend other controllers here                   
     */
     };
