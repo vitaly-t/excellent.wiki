@@ -2,7 +2,7 @@ Controller refers to a function that implements it, as it controls the DOM eleme
 
 ## Lifespan
 
-A controller's lifespan consists of three stages:
+A controller's lifespan consists of four stages:
 
 ```js
 excellent.addController('myController', function(ctrl) {
@@ -16,17 +16,22 @@ excellent.addController('myController', function(ctrl) {
 
     this.onInit = function() {
     /*
-        STAGE-2: Initialization. At this point all controllers have finished their
-                 initialization, and ready to communicate with each other.
-                    
-        In short, at this point you have access to 100% of the API:
-        run search methods, extend other controlers, bind to dynamic elements, etc.
+        STAGE-2: Initialization:
+                 - explicitly-bound controllers are ready for communications
+                 - can extend other controllers here                   
+    */
+    };
+
+    this.onPostInit = function() {
+    /*
+        STAGE-3: Post-initialization:
+                 - controllers created through extension are ready to communicate
     */
     };
 
     this.onDestroy = function() {
     /*
-        STAGE-3: Our element has been removed from the DOM,
+        STAGE-4: Destruction. Our element has been removed from the DOM,
                  time to release all associated resources, if needed.
     */
     };
@@ -38,8 +43,10 @@ See the API:
 
 * [addController]
 * [onInit]
+* [onPostInit]
 * [onDestroy]
 
 [onInit]:https://vitaly-t.github.io/excellent/EController.html#.event:onInit
+[onPostInit]:https://vitaly-t.github.io/excellent/EController.html#.event:onPostInit
 [onDestroy]:https://vitaly-t.github.io/excellent/EController.html#.event:onDestroy
 [addController]:https://vitaly-t.github.io/excellent/ERoot.html#addController
