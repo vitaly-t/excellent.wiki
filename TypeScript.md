@@ -51,7 +51,7 @@ Notice a bit of a hack with declaring the global `exports` variable. There must 
 
 ### Strictly-Typed Services
 
-Version 0.5.8 added the ability to make `services` namespace strictly-typed:
+Here's how you can make `services` namespace strictly-typed:
 
 ```ts
 import {ERoot, EController} from "excellent.js";
