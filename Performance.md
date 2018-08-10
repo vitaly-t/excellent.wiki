@@ -42,7 +42,7 @@ so they do not create unnecessary load on the browser.
 ### The Bottom Line
 
 In the end of the day, you get to work with DOM directly, because this is what this framework embraces.
-And when you generate some DOM content as a string, with controller references, put it into `node.innerHTML`,
+And when you generate DOM content as a string, with controller references, put it into `node.innerHTML`,
 and trigger the binding, you will get the fastest _element-to-controller_ binding possible.
 
 And on the subject of rendering performance, it becomes irrelevant, as it is fully in your hands how you decide to feed HTML into the DOM, and what pre-processing, if any, you will choose to do.
