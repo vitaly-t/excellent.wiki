@@ -29,8 +29,9 @@ app.addController('myController', function(ctrl) {
        
         // extending multiple controllers with a single call:
         var extCtrls = this.extend(['ctrlName1, ctrlName2', 'ctrlName3']);
-
-        // extCtrls = array with 3 controllers (either created or existing ones)
+        // extCtrls[0] = this.node.controllers.ctrlName1
+        // extCtrls[1] = this.node.controllers.ctrlName2
+        // extCtrls[2] = this.node.controllers.ctrlName3
     };
 });
 ```
