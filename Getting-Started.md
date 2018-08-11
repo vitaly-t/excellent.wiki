@@ -4,7 +4,8 @@
 $ npm install excellent.js
 ```
 
-Use `src/excellent.js` in your app for debugging, and `src/excellent.min.js` for distribution.
+Include `src/excellent.min.js` into your HTML's header. The library ships with source maps, so you do not
+need to use the original source file, although it is distributed alongside.
 
 # Usage
 
