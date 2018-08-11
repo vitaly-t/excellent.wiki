@@ -55,7 +55,7 @@ See also:
 
 ### Nested Controllers
 
-When the library parses a full controller name, it only cares that the last property is a function. Therefore, you can also nest controller functions onto each other, thus organizing controllers from generic to more specific ones:
+When the library parses a full controller name, it only cares that the last property is a function. Therefore, within a module, you can also nest controller functions onto each other, thus organizing controllers from generic to more specific ones:
 
 ```ts
 app.addModule('mod', scope => {
