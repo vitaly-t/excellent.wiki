@@ -82,3 +82,11 @@ So you can make use of the controller naming approach that conveys such specific
 <div e-bind="mod.trees.grow"></div>
 <div e-bind="mod.trees.grow.tall"></div>
 ```
+
+This will output in the browser:
+
+```
+Trees
+Grow
+Tall
+```
