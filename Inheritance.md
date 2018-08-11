@@ -9,7 +9,7 @@ app.addController('myController', function(ctrl) {
     this.onInit = function() {
 
         var extCtrl = this.extend('anotherController'); // extending controller
-        // extCtrl = new controller created, or an existing one
+        // extCtrl = this.node.controllers.anotherController
 
         // You add your own functionality here as needed...
     };
