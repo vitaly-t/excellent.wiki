@@ -35,7 +35,7 @@ app.addController('myController', function(ctrl) {
 });
 ```
 
-Optional dependency diagnostics is mainly useful when controller dynamically generates
+Optional dependency diagnostics [depends] is mainly useful when controller dynamically generates
 <i>controlled elements</i>, i.e. the dependency is dynamic, and not just through inheritance.
 
 ## Aliases
