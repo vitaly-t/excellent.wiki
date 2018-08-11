@@ -27,7 +27,6 @@ app.addController('myController', function(ctrl) {
 
     this.onInit = function() {
        
-        // extending multiple controllers with a single call:
         var extCtrls = this.extend(['ctrlName1, ctrlName2', 'ctrlName3']);
         // extCtrls[0] = this.node.controllers.ctrlName1
         // extCtrls[1] = this.node.controllers.ctrlName2
