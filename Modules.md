@@ -55,7 +55,7 @@ See also:
 
 ### Nested Controllers
 
-When the library parses full controller name, it only cares that the last property is a function. Therefore, you can also nest controller functions onto each other, organizing controllers from generic to more specific ones.
+When the library parses a full controller name, it only cares that the last property is a function. Therefore, you can also nest controller functions onto each other, thus organizing controllers from generic to more specific ones:
 
 ```ts
 app.addModule('mod', scope => {
@@ -73,4 +73,12 @@ app.addModule('mod', scope => {
     };
 
 });
+```
+
+So you can make use of the controller naming approach that conveys such specifics:
+
+```html
+<div e-bind="mod.trees"></div>
+<div e-bind="mod.trees.grow"></div>
+<div e-bind="mod.trees.grow.tall"></div>
 ```
