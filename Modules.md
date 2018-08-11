@@ -65,11 +65,11 @@ app.addModule('mod', scope => {
     };
 
     scope.trees.grow = ctrl => {
-        ctrl.node.innerHTML = 'Grow';
+        ctrl.node.innerHTML = 'Trees Grow';
     };
 
     scope.trees.grow.tall = ctrl => {
-        ctrl.node.innerHTML = 'Tall';
+        ctrl.node.innerHTML = 'Trees Grow Tall';
     };
 
 });
@@ -87,6 +87,6 @@ This will output in the browser:
 
 ```
 Trees
-Grow
-Tall
+Trees Grow
+Trees Grow Tall
 ```
