@@ -48,7 +48,7 @@ See also:
 
 * [Services]
 * [Inheritance]
-* Method [addModule](https://vitaly-t.github.io/excellent/ERoot.html#addModule)
+* [addModule](https://vitaly-t.github.io/excellent/ERoot.html#addModule)
 
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
 [Inheritance]:https://github.com/vitaly-t/excellent/wiki/Inheritance
