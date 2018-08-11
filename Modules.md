@@ -52,3 +52,25 @@ See also:
 
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
 [Inheritance]:https://github.com/vitaly-t/excellent/wiki/Inheritance
+
+### Nested Controllers
+
+When the library parses full controller name, it only cares that the last property is a function. Therefore, you can also nest controller functions onto each other, organizing controllers from generic to more specific ones.
+
+```ts
+app.addModule('mod', scope => {
+
+    scope.trees = ctrl => {
+        ctrl.node.innerHTML = 'Trees';
+    };
+
+    scope.trees.grow = ctrl => {
+        ctrl.node.innerHTML = 'Grow';
+    };
+
+    scope.trees.grow.tall = ctrl => {
+        ctrl.node.innerHTML = 'Tall';
+    };
+
+});
+```
