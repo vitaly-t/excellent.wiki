@@ -4,10 +4,10 @@ But it usually doesn't go far beyond just playing, because in order to build som
 
 * A way to abstract a piece of code into a component
 * A way for one component to extend functionality of another
-* A way to modulate components, to avoid naming conflicts
-* A way to link an abstract component to a DOM element
 * A way for components to communicate with each other
-* A way for components to support the notion of lifespan
+* A way to organize / group / modulate components
+* A way to link a component to a DOM element
+* A way for components to monitor their lifespan
 
 Those are just at the top of the list. And to make matters worse, raw DOM is quite slow. That's why UI frameworks
 go an extra mile either shadowing DOM or minimizing interaction with it otherwise.
