@@ -1,4 +1,4 @@
-The examples below only show some basic things one can do with the library, trying to cover as much API as possible.
+The examples below only show some basic things one can do with the library.
 
 | Examples        | Plunker      
 | :------------- |:-------------:
