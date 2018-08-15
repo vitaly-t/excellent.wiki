@@ -1,5 +1,5 @@
 The examples below only show some basic things one can do with the library.
-You should always use the [official API], plus the [WiKi] pages for more details.
+For details, please use the [official API], plus the [WiKi] pages.
 
 | Examples        | Plunker      
 | :------------- |:-------------:
