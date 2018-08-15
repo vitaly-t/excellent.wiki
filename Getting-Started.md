@@ -5,7 +5,8 @@ $ npm install excellent.js
 ```
 
 Include `src/excellent.min.js` into your HTML's header. The library ships with source maps, so you do not
-need to use the original `excellent.js` file, though it is included in distribution.
+need to use the original `excellent.js` file, though it is included in distribution, along with `excellent.min.js.gzip`
+for production.
 
 # Usage
 
