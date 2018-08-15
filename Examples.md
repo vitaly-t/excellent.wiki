@@ -1,4 +1,5 @@
 The examples below only show some basic things one can do with the library.
+When building your own components, it is advised to rely on the available API.
 
 | Examples        | Plunker      
 | :------------- |:-------------:
