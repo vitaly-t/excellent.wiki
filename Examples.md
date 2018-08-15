@@ -1,4 +1,4 @@
-The examples below are ordered by increasing complexity.
+The examples below only show some basic things one can do with the library, trying to cover as much API as possible.
 
 | Examples        | Plunker      
 | :------------- |:-------------:
@@ -9,7 +9,7 @@ The examples below are ordered by increasing complexity.
 | Generating simple/static elements | [open](http://plnkr.co/edit/IBdNp749POjJoRjG5JeJ?p=preview)
 | Generating controlled elements | [open](http://plnkr.co/edit/zRciDGFo86LmgHpWuAPo?p=preview)
 | Using [Modules] and [Services] | [open](http://plnkr.co/edit/xAOAb6SSDqyfrPktKHPp?p=preview)
-| Complex demo with many features used | [open](http://plnkr.co/edit/Facol7fPl3U30AZpzxNA?p=preview)
+| A list templated list of controlled elements | [open](http://plnkr.co/edit/Facol7fPl3U30AZpzxNA?p=preview)
 | Dynamic module loading | [open](http://plnkr.co/edit/M8QI6zFMtHqkL9tbtvh3?p=preview)
 | Performance + Stress test | [open](http://plnkr.co/edit/Q1SmfYWwxXBvFlN2Gsks?p=preview)
 | Dynamically loaded views | [open](http://plnkr.co/edit/73WbaTZ7nX9jQLeVmSon?p=preview)
