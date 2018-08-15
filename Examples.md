@@ -1,5 +1,5 @@
 The examples below only show some basic things one can do with the library.
-When building your own components, it is advised to rely on the available API.
+You should always use the [official API], plus the [WiKi] pages for more details.
 
 | Examples        | Plunker      
 | :------------- |:-------------:
@@ -21,3 +21,5 @@ Please let me know if you need more specific examples, and I will add those.
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
 [Root Name]:https://github.com/vitaly-t/excellent/wiki/Root-Name
 [Inheritance]:https://github.com/vitaly-t/excellent/wiki/Inheritance
+[official API]:https://vitaly-t.github.io/excellent/
+[WiKi]:https://github.com/vitaly-t/excellent/wiki
