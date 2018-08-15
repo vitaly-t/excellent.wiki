@@ -22,7 +22,7 @@ excellent.addController('myController', function(ctrl) {
     */
     };
 
-    this.onPostInit = function() {
+    this.onReady = function() {
     /*
         STAGE-3: Post-initialization:
                  - controllers created through extension are ready to communicate
@@ -43,10 +43,10 @@ See the API:
 
 * [addController]
 * [onInit]
-* [onPostInit]
+* [onReady]
 * [onDestroy]
 
 [onInit]:https://vitaly-t.github.io/excellent/EController.html#.event:onInit
-[onPostInit]:https://vitaly-t.github.io/excellent/EController.html#.event:onPostInit
+[onReady]:https://vitaly-t.github.io/excellent/EController.html#.event:onReady
 [onDestroy]:https://vitaly-t.github.io/excellent/EController.html#.event:onDestroy
 [addController]:https://vitaly-t.github.io/excellent/ERoot.html#addController
