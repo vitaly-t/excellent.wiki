@@ -14,4 +14,4 @@ The best way to learn is by looking at [working code examples](./Examples), star
 
 Note that most of the examples use `app` as the alternative [Root Name](https://github.com/vitaly-t/excellent/wiki/Root-Name).
 
-And you will find it a much nicer experience using this library via strictly-typed TypeScript, see [the usage instructions](https://github.com/vitaly-t/excellent/wiki/TypeScript).
+And you will find it a much nicer experience using this library via its TypeScript declarations, see [the usage instructions](https://github.com/vitaly-t/excellent/wiki/TypeScript).
