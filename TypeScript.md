@@ -19,7 +19,7 @@ The TypeScript declarations will be picked up automatically, so you can start wr
 ```ts
 import {ERoot, EController} from 'excellent.js';
 
-declare const excellent: ERoot; // declare Excellent.js global variable
+declare const excellent: ERoot; // declare the global root variable
 
 excellent.addController('myController', (ctrl: EController) => {
     ctrl.node.innerHTML = 'Hello World!';
