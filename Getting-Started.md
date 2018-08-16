@@ -12,6 +12,6 @@ for production.
 
 The best way to learn is by looking at [working code examples](./Examples), starting with the simplest ones at the top, and progressing to more interesting ones toward the bottom.
 
-And you can write a much nicer code, by using TypeScript, see [the usage instructions](https://github.com/vitaly-t/excellent/wiki/TypeScript).
-
 Note that most of the examples use `app` as the alternative [Root Name](https://github.com/vitaly-t/excellent/wiki/Root-Name).
+
+And you can write a much nicer code, by using TypeScript, see [the usage instructions](https://github.com/vitaly-t/excellent/wiki/TypeScript).
