@@ -8,7 +8,6 @@ For details, please use the [official API], plus the [WiKi] pages.
 | Communication between controllers and the app | [open](http://plnkr.co/edit/8QpV8UgJ2tpfsueZYpfU?p=preview)
 | Testing lifespan + events of a controller and the app | [open](http://plnkr.co/edit/vWG925FO0EBRRJvKNO9Z?p=preview)
 | Derivation / Inheritance of controllers (see [Inheritance]) | [open](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview) 
-| Generating simple/static elements | [open](http://plnkr.co/edit/IBdNp749POjJoRjG5JeJ?p=preview)
 | Binding generated controlled elements | [open](http://plnkr.co/edit/zRciDGFo86LmgHpWuAPo?p=preview)
 | Attaching to generated controlled elements | [open](http://plnkr.co/edit/UFWOcz0QicsBWN0auGJq?p=preview)
 | Using [Modules] and [Services] | [open](http://plnkr.co/edit/xAOAb6SSDqyfrPktKHPp?p=preview)
