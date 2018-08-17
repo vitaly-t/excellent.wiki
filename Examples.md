@@ -9,7 +9,7 @@ For details, please use the [official API], plus the [WiKi] pages.
 | Testing lifespan + events of a controller and the app | [open](http://plnkr.co/edit/vWG925FO0EBRRJvKNO9Z?p=preview)
 | Derivation / Inheritance of controllers (see [Inheritance]) | [open](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview) 
 | Binding generated controlled elements | [open](http://plnkr.co/edit/zRciDGFo86LmgHpWuAPo?p=preview)
-| Attaching to generated controlled elements | [open](http://plnkr.co/edit/UFWOcz0QicsBWN0auGJq?p=preview)
+| Attaching to newly generated elements | [open](http://plnkr.co/edit/UFWOcz0QicsBWN0auGJq?p=preview)
 | Using [Modules] and [Services] | [open](http://plnkr.co/edit/xAOAb6SSDqyfrPktKHPp?p=preview)
 | A list templated list of controlled elements | [open](http://plnkr.co/edit/Facol7fPl3U30AZpzxNA?p=preview)
 | Dynamic module loading | [open](http://plnkr.co/edit/M8QI6zFMtHqkL9tbtvh3?p=preview)
