@@ -42,7 +42,7 @@ Optional dependency diagnostics [depends] is mainly useful when controller dynam
 
 Support for inheritance gives also an easy way to aliasing controllers, so you do not have to use long-syntax bindings.
 
-If you have a binding like this:
+If you have a repeated binding like this:
 
 ```html
 <div e-bind="autoSubmitForm, module1.autoValidate, module2.warnOnClick"></div>
