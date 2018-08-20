@@ -4,7 +4,7 @@ For details, please use the [official API], plus the [WiKi] pages.
 
 | Examples        | Plunker      
 | :------------- |:-------------:
-| A basic element change by a controller | [open](http://plnkr.co/edit/6kj2uyQmhcWqWzIfz0CA?p=preview)
+| Basic use of controllers | [open](http://plnkr.co/edit/6kj2uyQmhcWqWzIfz0CA?p=preview)
 | Communication between controllers and the app | [open](http://plnkr.co/edit/8QpV8UgJ2tpfsueZYpfU?p=preview)
 | Testing lifespan + events of a controller and the app | [open](http://plnkr.co/edit/vWG925FO0EBRRJvKNO9Z?p=preview)
 | Derivation / Inheritance of controllers (see [Inheritance]) | [open](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview) 
