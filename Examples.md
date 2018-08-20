@@ -15,6 +15,7 @@ For details, please use the [official API], plus the [WiKi] pages.
 | Dynamic module loading | [open](http://plnkr.co/edit/M8QI6zFMtHqkL9tbtvh3?p=preview)
 | Testing performance | [open](http://plnkr.co/edit/Q1SmfYWwxXBvFlN2Gsks?p=preview)
 | Dynamically loaded views | [open](http://plnkr.co/edit/73WbaTZ7nX9jQLeVmSon?p=preview)
+| Playing with movable panels | [open](http://plnkr.co/edit/3oG4d9QqBbZ55wirDAtK?p=preview)
 
 Please let me know if you need more specific examples, and I will add those.
 
