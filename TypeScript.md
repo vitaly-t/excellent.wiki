@@ -78,7 +78,7 @@ interface MyServices {
     // plus any other services here...
 }
 
-// One of the services:
+// Implementing our services:
 interface NewsService {
     getMessage(): string;
 }
