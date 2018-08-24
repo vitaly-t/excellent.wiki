@@ -19,7 +19,9 @@ The TypeScript declarations will be picked up automatically, so you can start wr
 ```ts
 import {ERoot, EController} from 'excellent.js';
 
-declare const excellent: ERoot; // declare the global root variable
+// declaring the library's root name here, which also can be
+// an alternative name, if you used e-root attribute.
+declare const excellent: ERoot;
 
 excellent.addController('myController', (ctrl: EController) => {
     ctrl.node.innerHTML = 'Hello World!';
