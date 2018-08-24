@@ -53,14 +53,4 @@ right out of the box. See also [Modules](https://github.com/vitaly-t/excellent/w
 
 If you like the overall idea so far, then let's jump into [Getting Started](https://github.com/vitaly-t/excellent/wiki/Getting-Started) ;)
 
-## Simplicity
-
-Large UI frameworks are known to rely on model bindings, to watch and react to data changes, and for parameterization, which often creates issues with performance, along with HTML full of custom attributes that use complex syntax.
-
-This library keeps you away from that, offering the following instead:
-
-* You only use attribute `e-bind`, assigned to the names of controllers.
-* Each controller is given direct access to its DOM element, to modify it freely.
-* Controllers communicate with each other directly, so no need for model binding.
- 
 [Performance]:https://github.com/vitaly-t/excellent/wiki/Performance
