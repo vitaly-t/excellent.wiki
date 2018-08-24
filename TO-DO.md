@@ -3,7 +3,6 @@ This document is not part of the official documentation. The author created it t
 ---
 
 * Consider integrating `MutationObserver` into tests, as suggested [here](https://github.com/thymikee/jest-preset-angular/issues/63).
-* Add mutual see-references into `ERoot.find` and `ERoot.findOne`
 
 ### Components Playground
 
