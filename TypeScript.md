@@ -4,6 +4,17 @@ This library is distributed with its own TypeScript declarations in file [./src/
 
 Although the approach described here may be not optimal, but it is very simple, with no configuration (does not require `tsconfig.json` at all), and it works well. And if you know a better way, then please let me know.
 
+And if you have to use `tsconfig.json` for something else, then in case it stops this library from working correctly, it requires the following configuration options:
+
+```json
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "es5"
+  }
+}
+```
+
 _Tested with TypeScript v3.0.1_
 
 ---
