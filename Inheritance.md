@@ -84,7 +84,7 @@ app.addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
     // this = created alias controller
 
     c1.someMethod(/* parameters */);
-    c2.anotherMethod(/* parameters */);
+    c2.someMethod(/* parameters */);
 });
 ```
 
