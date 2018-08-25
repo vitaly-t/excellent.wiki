@@ -59,7 +59,7 @@ app.addController('autoForm', function(ctrl) {
 });
 ```
 
-So you can reduce your HTML to just this:
+And then you can reduce your HTML to just this:
 
 ```html
 <div e-bind="autoForm"></div>
