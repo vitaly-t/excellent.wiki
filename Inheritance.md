@@ -69,7 +69,9 @@ See also [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
 
 ---
 
-You can even take it a notch further, and implement something reusable, like this:
+**UPDATE:** Examples below are for academical purposes only, because version 1.2.0 of the library integrated method [addAlias], so you no longer need to implement it yourself.
+
+Implementing a reusable `addAlias` function:
 
 ```js
 // accepts a single controller or an array of controllers:
@@ -102,8 +104,6 @@ addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
     c2.anotherMethod(/* parameters */);
 });
 ```
-
-**UPDATE:** Version 1.2.0 of the library integrated method [addAlias].
 
 [extend]:https://vitaly-t.github.io/excellent/EController.html#extend
 
