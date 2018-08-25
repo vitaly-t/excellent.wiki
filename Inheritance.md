@@ -85,7 +85,6 @@ function addAlias(name, controllers, cb) {
     });
 }
 ```
-**NOTE:** Method `addAlias` will soon be integrated into the library.
 
 And then you can create an alias with a single line:
 
@@ -103,6 +102,8 @@ addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
     c2.anotherMethod(/* parameters */);
 });
 ```
+
+**NOTE:** Method `addAlias` will soon be integrated into the library.
 
 [extend]:https://vitaly-t.github.io/excellent/EController.html#extend
 
