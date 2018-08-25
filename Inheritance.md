@@ -72,12 +72,14 @@ See also [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
 You can even take it a notch further, and implement something reusable, like this:
 
 ```js
+// can take a single controller or an array of controllers:
 function addAlias(name, controllers, cb) {
     app.addController(name, function() {
         this.onInit = function() {
             var c = this.extend(controllers);
             if(typeof cb === 'function') {
-                cb(c); // the caller wants to re-configure controllers
+                c = Array.isArray(c) ? c : [c];
+                cb.apply(this, c); // the caller wants to re-configure controllers
             }
         };
     });
@@ -87,15 +89,15 @@ function addAlias(name, controllers, cb) {
 And then you can create an alias with a single line:
 
 ```js
-addAlias('aliasName', ['ctrl1', 'ctrl2']);
+addAlias('aliasName', ['controller1', 'controller2']);
 ```
 
 or re-configure controllers at the same time:
 
 ```js
-addAlias('aliasName', ['ctrl1', 'ctrl2'], function(c) {
-    c[0].someMethod(/* parameters */);
-    c[1].anotherMethod(/* parameters */);
+addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
+    c1.someMethod(/* parameters */);
+    c2.anotherMethod(/* parameters */);
 });
 ```
 
