@@ -10,6 +10,8 @@ https://stackoverflow.com/questions/52012099/new-es6-class-instance-from-an-exis
 
 And testing for an ES6 class:
 
+* Consider adding `addAlias` from https://github.com/vitaly-t/excellent/wiki/Inheritance
+
 ```js
 function isClass(func) {
     return typeof func === 'function'
