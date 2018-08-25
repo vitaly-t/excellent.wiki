@@ -103,7 +103,7 @@ addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
 });
 ```
 
-**UPDATE:** Version 1.2.0 of the library integrated method [addAlias], so you no longer need to implement it.
+**UPDATE:** Version 1.2.0 of the library integrated method [addAlias].
 
 [extend]:https://vitaly-t.github.io/excellent/EController.html#extend
 
