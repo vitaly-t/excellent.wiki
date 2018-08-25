@@ -48,7 +48,7 @@ If you have a binding like this:
 <div e-bind="autoSubmit, module1.validate, module2.warnOnClick"></div>
 ```
 
-You can simply alias it with another controller:
+You can alias it with another controller:
 
 ```js
 app.addController('autoForm', function(ctrl) {
