@@ -124,9 +124,7 @@ app.addController('myController', (ctrl: MyController) => {
 If you follow such pattern, then you can re-cast controllers at any point , and use the strict type:
 
 ```js
-app.onReady = function () {
-    const e = document.getElementById('someId');
-    const c = <MyController>app.attach(e, 'last');
-    c.setMessage('hello!');
-};
+const e = document.getElementById('someId');
+const c = <MyController>app.attach(e, 'last');
+c.setMessage('hello!');
 ```
