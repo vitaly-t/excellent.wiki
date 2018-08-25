@@ -72,7 +72,7 @@ See also [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
 You can even take it a notch further, and implement something reusable, like this:
 
 ```js
-// can take a single controller or an array of controllers:
+// accepts a single controller or an array of controllers:
 function addAlias(name, controllers, cb) {
     app.addController(name, function() {
         this.onInit = function() {
