@@ -84,7 +84,7 @@ function addAlias(name, controllers, cb) {
         };
     });
 }
-// This even may become integrated in later versions of the library ;)
+// NOTE: Method addAlias will soon be integrated into the library ;)
 ```
 
 And then you can create an alias with a single line:
