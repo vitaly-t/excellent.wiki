@@ -1,3 +1,7 @@
+- [Integration](#integration)
+- [Strictly-Typed Services](#strictly-typed-services)
+- [Strictly-Typed Controllers](#strictly-typed-controllers)
+
 ### Adding this library into your TypeScript project.
 
 This library is distributed with its own TypeScript declarations in file [./src/excellent.d.ts](https://github.com/vitaly-t/excellent/blob/master/src/excellent.d.ts).
@@ -17,7 +21,7 @@ And if you have to use `tsconfig.json` for something else, then in case it stops
 
 _Tested with TypeScript v3.0.1_
 
----
+### Integration
 
 Add `Excellent.js` to your project as a dependency and install it:
 
