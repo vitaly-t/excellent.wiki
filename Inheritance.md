@@ -69,12 +69,17 @@ See also [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
 
 ---
 
-You can even take it a notch further, and implement something like this:
+You can even take it a notch further, and implement something reusable, like this:
 
 ```js
-function addAlias(name, controllers) {
+function addAlias(name, controllers, cb) {
     app.addController(name, function() {
-        this.onInit = this.extend.bind(this, controllers);
+        this.onInit = function() {
+            var c = this.extend(controllers);
+            if(typeof cb === 'function') {
+                cb(c); // the caller wants to re-configure controllers
+            }
+        };
     });
 }
 ```
@@ -82,8 +87,18 @@ function addAlias(name, controllers) {
 And then you can create an alias with a single line:
 
 ```js
-addAlias('aliasName', ['ctrl1', 'ctrl2', ...]);
+addAlias('aliasName', ['ctrl1', 'ctrl2']);
 ```
+
+or re-configure controllers at the same time:
+
+```js
+addAlias('aliasName', ['ctrl1', 'ctrl2'], c => {
+    c[0].someMethod(/* parameters */);
+    c[1].anotherMethod(/* parameters */);
+});
+```
+
 [extend]:https://vitaly-t.github.io/excellent/EController.html#extend
 
 See methods [extend] and [depends].
