@@ -95,3 +95,34 @@ excellent.addController('first', (ctrl: EController) => {
     ctrl.node.innerHTML = news.getMessage();
 });
 ```
+
+### Strictly-Typed Controllers
+
+You can use strict types for controllers, and even export those for easier integration.
+
+```js
+interface MyController extends EController {
+    // declaring public properties and methods;
+
+    setMessage(msg: string);
+}
+
+app.addController('myController', (ctrl: MyController) => {
+    // implementing public properties and methods,
+    // as per interface MyController declaration;
+
+    ctrl.setMessage = function (msg: string) {
+        ctrl.node.innerHTML = msg;
+    };
+});
+```
+
+If you follow such pattern, then you can re-cast controllers at any point , and use the correct type:
+
+```js
+app.onReady = function () {
+    const e = document.getElementById('someId');
+    const c = <MyController>app.attach(e, 'last');
+    c.setMessage('hello!');
+};
+```
