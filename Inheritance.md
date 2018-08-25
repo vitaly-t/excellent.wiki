@@ -93,7 +93,7 @@ addAlias('aliasName', ['ctrl1', 'ctrl2']);
 or re-configure controllers at the same time:
 
 ```js
-addAlias('aliasName', ['ctrl1', 'ctrl2'], c => {
+addAlias('aliasName', ['ctrl1', 'ctrl2'], function(c) {
     c[0].someMethod(/* parameters */);
     c[1].anotherMethod(/* parameters */);
 });
