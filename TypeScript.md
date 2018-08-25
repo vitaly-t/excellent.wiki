@@ -102,7 +102,7 @@ excellent.addController('first', (ctrl: EController) => {
 
 ### Strictly-Typed Controllers
 
-You can use strict types for controllers, and even export those for easier integration.
+You can use strict types for controllers, and share them for easier integration.
 
 ```js
 interface MyController extends EController {
