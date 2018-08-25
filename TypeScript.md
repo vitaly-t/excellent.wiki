@@ -121,7 +121,7 @@ app.addController('myController', (ctrl: MyController) => {
 });
 ```
 
-If you follow such pattern, then you can re-cast controllers at any point , and use the correct type:
+If you follow such pattern, then you can re-cast controllers at any point , and use the strict type:
 
 ```js
 app.onReady = function () {
