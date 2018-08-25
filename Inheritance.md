@@ -40,7 +40,7 @@ Optional dependency diagnostics [depends] is mainly useful when controller dynam
 
 ## Aliases
 
-Support for inheritance gives also an easy way to aliasing controllers, so you do not have to use long-syntax bindings.
+Support for inheritance gives also an easy way to aliasing controllers, to avoid use of long-syntax bindings, and/or for re-configuration.
 
 If you have a repeated binding like this:
 
@@ -54,7 +54,7 @@ You can simply alias it with another controller:
 app.addController('autoForm', function(ctrl) {
     this.onInit = function() {
         var c = this.extend(['autoSubmit', 'module1.validate', 'module2.warnOnClick']);
-        // you can even re-configure your controllers c[0], c[1] and c[2] here, if needed
+        // you can re-configure your controllers c[0], c[1] and c[2] here, if needed
     };
 });
 ```
