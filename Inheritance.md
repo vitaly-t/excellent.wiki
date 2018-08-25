@@ -97,6 +97,8 @@ or re-configure controllers at the same time:
 
 ```js
 addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
+    // this = created alias controller
+
     c1.someMethod(/* parameters */);
     c2.anotherMethod(/* parameters */);
 });
