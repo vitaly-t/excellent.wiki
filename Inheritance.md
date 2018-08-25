@@ -78,14 +78,14 @@ function addAlias(name, controllers, cb) {
         this.onInit = function() {
             var c = this.extend(controllers);
             if(typeof cb === 'function') {
-                c = Array.isArray(c) ? c : [c];
-                cb.apply(this, c); // the caller wants to re-configure controllers
+                // the caller wants to re-configure controllers
+                cb.apply(this, Array.isArray(c) && c || [c]);
             }
         };
     });
 }
-// NOTE: Method addAlias will soon be integrated into the library ;)
 ```
+**NOTE:** Method `addAlias` will soon be integrated into the library.
 
 And then you can create an alias with a single line:
 
