@@ -69,35 +69,18 @@ See also [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
 
 ---
 
-**UPDATE:** Examples below are for academical purposes only, because version 1.2.0 of the library integrated method [addAlias], so you no longer need to implement it yourself.
+Version 1.2.0 of the library added method [addAlias], to simplify creation and configuration of aliases.
 
-Implementing a reusable `addAlias` function:
-
-```js
-// accepts a single controller or an array of controllers:
-function addAlias(name, controllers, cb) {
-    app.addController(name, function() {
-        this.onInit = function() {
-            var c = this.extend(controllers);
-            if(typeof cb === 'function') {
-                // the caller wants to re-configure controllers
-                cb.apply(this, Array.isArray(c) && c || [c]);
-            }
-        };
-    });
-}
-```
-
-And then you can create an alias with a single line:
+You can create an alias with just a single line:
 
 ```js
-addAlias('aliasName', ['controller1', 'controller2']);
+app.addAlias('aliasName', ['controller1', 'controller2']);
 ```
 
 or re-configure controllers at the same time:
 
 ```js
-addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
+app.addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
     // this = created alias controller
 
     c1.someMethod(/* parameters */);
