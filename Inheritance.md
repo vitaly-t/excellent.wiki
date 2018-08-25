@@ -103,7 +103,7 @@ addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
 });
 ```
 
-**NOTE:** Method `addAlias` will soon be integrated into the library.
+**UPDATE:** Version 1.2.0 of the library integrated method [addAlias], so you no longer need to implement it.
 
 [extend]:https://vitaly-t.github.io/excellent/EController.html#extend
 
@@ -111,3 +111,4 @@ See methods [extend] and [depends].
 
 [extend]:https://vitaly-t.github.io/excellent/EController.html#extend
 [depends]:https://vitaly-t.github.io/excellent/EController.html#depends
+[addAlias]:https://vitaly-t.github.io/excellent/ERoot.html#addAlias
