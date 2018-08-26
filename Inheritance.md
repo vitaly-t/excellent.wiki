@@ -88,7 +88,7 @@ app.addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
 });
 ```
 
-But when only creating an alias for a single controller, method [getCtrlFunc] is more appropriate:
+But when creating a bare alias for a single controller, method [getCtrlFunc] is more appropriate:
 
 ```js
 app.addController('shortName', app.getCtrlFunc('module1.very.long.name'));
