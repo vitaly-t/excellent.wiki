@@ -96,17 +96,10 @@ Trees Grow Tall
 Sometimes you may want to introduce a module to alias controllers from other module(s), for simpler references, with the help of method [getCtrlFunc]:
 
 ```js
-(function (e) {
-    'use strict';
-
-    function localModule(scope) {
-        this.print = e.getCtrlFunc('printModule.default.showUI');
-        this.report = e.getCtrlFunc('reportsModule.fiscal.annual');
-    }
-
-    e.addModule('local', localModule);
-
-})(excellent);
+app.addModule('local', function() {
+    this.print = app.getCtrlFunc('printModule.default.showUI');
+    this.report = app.getCtrlFunc('reportsModule.fiscal.annual');
+});
 ```
 
 [getCtrlFunc]:https://vitaly-t.github.io/excellent/ERoot.html#getCtrlFunc
