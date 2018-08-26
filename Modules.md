@@ -44,15 +44,6 @@ An application that includes such module can use its controllers by their full n
 
 You can also use modules for non-reusable components, splitting the logic of your application.
 
-See also:
-
-* [Services]
-* [Inheritance]
-* [addModule](https://vitaly-t.github.io/excellent/ERoot.html#addModule)
-
-[Services]:https://github.com/vitaly-t/excellent/wiki/Services
-[Inheritance]:https://github.com/vitaly-t/excellent/wiki/Inheritance
-
 ### Nested Controllers
 
 When this library parses a full controller name, it only cares that the last property is a function. Therefore, within a module, you can also stack controller functions onto each other, thus organizing controllers from generic to more specific ones:
@@ -114,4 +105,13 @@ versus:
 <div e-bind="reportsModule.fiscal.annual"></div>
 ```
 
+See also:
+
+* [Services]
+* [Inheritance]
+* [addModule]
+
+[addModule]:https://vitaly-t.github.io/excellent/ERoot.html#addModule
+[Services]:https://github.com/vitaly-t/excellent/wiki/Services
+[Inheritance]:https://github.com/vitaly-t/excellent/wiki/Inheritance
 [getCtrlFunc]:https://vitaly-t.github.io/excellent/ERoot.html#getCtrlFunc
