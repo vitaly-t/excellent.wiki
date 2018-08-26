@@ -93,8 +93,9 @@ Trees Grow Tall
 
 ### Modules-Aliases
 
-Sometimes you may want to introduce a module that would simply alias controllers from other module(s), for simpler references:
+Sometimes you may want to introduce a module that would simply alias controllers from other module(s), for simpler references, with the help of method [getCtrlFunc]:
 
+```js
 (function (e) {
     'use strict';
 
@@ -107,3 +108,5 @@ Sometimes you may want to introduce a module that would simply alias controllers
 
 })(excellent);
 ```
+
+[getCtrlFunc]:https://vitaly-t.github.io/excellent/ERoot.html#getCtrlFunc
