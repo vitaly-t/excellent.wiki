@@ -102,4 +102,14 @@ app.addModule('local', function() {
 });
 ```
 
+so in your app you can the following bindings equally:
+
+```html
+<div e-bind="printModule.default.showUI"></div>
+```
+the same as:
+```html
+<div e-bind="local.print"></div>
+```
+
 [getCtrlFunc]:https://vitaly-t.github.io/excellent/ERoot.html#getCtrlFunc
