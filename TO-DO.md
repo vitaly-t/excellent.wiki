@@ -17,7 +17,7 @@ function isClass(func) {
 }
 ```
 
-* Consider adding `addAlias` from https://github.com/vitaly-t/excellent/wiki/Inheritance
+* Consider adding `getController` for the root, to be able to get the controller function, and create aliases for it inside a module or elsewhere.
 
 ### Components Playground
 
