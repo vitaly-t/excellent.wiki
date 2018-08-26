@@ -105,13 +105,13 @@ app.addModule('local', function() {
 so in your app you can use the following bindings equally:
 
 ```html
-<div e-bind="printModule.default.showUI"></div>
-<div e-bind="reportsModule.fiscal.annual"></div>
-```
-and
-```html
 <div e-bind="local.print"></div>
 <div e-bind="local.report"></div>
+```
+versus:
+```html
+<div e-bind="printModule.default.showUI"></div>
+<div e-bind="reportsModule.fiscal.annual"></div>
 ```
 
 [getCtrlFunc]:https://vitaly-t.github.io/excellent/ERoot.html#getCtrlFunc
