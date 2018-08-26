@@ -90,3 +90,20 @@ Trees
 Trees Grow
 Trees Grow Tall
 ```
+
+### Modules-Aliases
+
+Sometimes you may want to introduce a module that would simply alias controllers from other module(s), for simpler references:
+
+(function (e) {
+    'use strict';
+
+    function localModule(scope) {
+        this.print = e.getCtrlFunc('printModule.default.showUI');
+        this.report = e.getCtrlFunc('reportsModule.fiscal.annual');
+    }
+
+    e.addModule('local', localModule);
+
+})(excellent);
+```
