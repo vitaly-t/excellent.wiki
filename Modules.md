@@ -102,12 +102,12 @@ app.addModule('local', function() {
 });
 ```
 
-so in your app you can the following bindings equally:
+so in your app you can use the following bindings equally:
 
 ```html
 <div e-bind="printModule.default.showUI"></div>
 ```
-the same as:
+and
 ```html
 <div e-bind="local.print"></div>
 ```
