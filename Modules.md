@@ -110,8 +110,10 @@ See also:
 * [Services]
 * [Inheritance]
 * [addModule]
+* [addAlias]
 
 [addModule]:https://vitaly-t.github.io/excellent/ERoot.html#addModule
+[addAlias]:https://vitaly-t.github.io/excellent/ERoot.html#addAlias
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
 [Inheritance]:https://github.com/vitaly-t/excellent/wiki/Inheritance
 [getCtrlFunc]:https://vitaly-t.github.io/excellent/ERoot.html#getCtrlFunc
