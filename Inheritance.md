@@ -88,9 +88,11 @@ app.addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
 });
 ```
 
-However, when only creating an alias for a single controller, method [getCtrlFunc] is more appropriate.
+However, when only creating an alias for a single controller, method [getCtrlFunc] is more appropriate:
 
-[extend]:https://vitaly-t.github.io/excellent/EController.html#extend
+```js
+app.addController('shortName', app.getCtrlFunc('module1.very.long.name'));
+```
 
 See the API methods:
 
