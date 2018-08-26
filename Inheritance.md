@@ -69,7 +69,7 @@ See also [online demo](http://plnkr.co/edit/1eb2Y88slO7sNXVJCWug?p=preview).
 
 ---
 
-Version 1.2.0 of the library added method [addAlias], to simplify creation and configuration of aliases.
+Method [addAlias] simplifies creation and configuration of aliases that can be done in one step.
 
 You can create an alias with just a single line:
 
@@ -88,14 +88,18 @@ app.addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
 });
 ```
 
+However, when only creating an alias for a single controller, method [getCtrlFunc] is more appropriate.
+
 [extend]:https://vitaly-t.github.io/excellent/EController.html#extend
 
 See the API methods:
 
 * [addAlias]
+* [getCtrlFunc]
 * [extend]
 * [depends]
 
 [extend]:https://vitaly-t.github.io/excellent/EController.html#extend
 [depends]:https://vitaly-t.github.io/excellent/EController.html#depends
 [addAlias]:https://vitaly-t.github.io/excellent/ERoot.html#addAlias
+[getCtrlFunc]:https://vitaly-t.github.io/excellent/ERoot.html#getCtrlFunc
