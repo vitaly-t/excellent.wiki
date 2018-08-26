@@ -90,7 +90,11 @@ app.addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
 
 [extend]:https://vitaly-t.github.io/excellent/EController.html#extend
 
-See methods [extend], [depends] and [addAlias].
+See the API methods:
+
+* [addAlias]
+* [extend]
+* [depends]
 
 [extend]:https://vitaly-t.github.io/excellent/EController.html#extend
 [depends]:https://vitaly-t.github.io/excellent/EController.html#depends
