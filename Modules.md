@@ -93,7 +93,7 @@ Trees Grow Tall
 
 ### Modules-Aliases
 
-Sometimes you may want to introduce a module to alias controllers from other module(s), for simpler references, with the help of method [getCtrlFunc]:
+Sometimes you might use a module to alias controllers from other module(s), for simpler references, with the help of method [getCtrlFunc]:
 
 ```js
 app.addModule('local', function() {
