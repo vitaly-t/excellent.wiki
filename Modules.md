@@ -100,7 +100,7 @@ so you can use the following bindings equally:
 <div e-bind="local.print"></div>
 <div e-bind="local.report"></div>
 ```
-versus:
+and
 ```html
 <div e-bind="printModule.default.showUI"></div>
 <div e-bind="reportsModule.fiscal.annual"></div>
