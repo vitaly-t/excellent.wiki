@@ -4,7 +4,7 @@
 
 ---
 
-**Q:** Can I link an element to a controller without using the bindings?
+**Q:** Can I link an element to a controller(s) without using the bindings?
 
 **A:** Certainly, using method [ERoot.attach], although it is primarily for integration.
 
