@@ -89,11 +89,11 @@ or maybe because you just want different names. Method [getCtrlFunc] comes to he
 
 ```js
 app.addModule('local', function() {
-    // safe approach, through parsing:
+    // safe approach (recommended), through parsing:
     this.print = app.getCtrlFunc('printModule.default.showUI');
     this.report = app.getCtrlFunc('reportsModule.fiscal.annual');
 
-    // unsafe approach, directly:
+    // unsafe approach, through direct reference:
     // this.print = app.modules.printModule.default.showUI;
     // this.report = app.modules.reportsModule.fiscal.annual;
 });
