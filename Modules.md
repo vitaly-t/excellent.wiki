@@ -85,7 +85,7 @@ Trees Grow Tall
 ### Modules-Aliases
 
 Sometimes you might use a module to alias controllers from other module(s), for simpler references,
-or maybe because you just want different names. Method [getCtrlFunc] comes to help here:
+or maybe because you just want different names. Method [getCtrlFunc] is the best way to do it:
 
 ```js
 app.addModule('local', function() {
