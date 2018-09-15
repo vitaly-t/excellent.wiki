@@ -16,10 +16,3 @@ function isClass(func) {
         && /^class\s/.test(Function.prototype.toString.call(func));
 }
 ```
-
-* Consider adding `getController` for the root, to be able to get the controller function, and create aliases for it inside a module or elsewhere.
-
-### Components Playground
-
-* [Movable](http://plnkr.co/edit/3oG4d9QqBbZ55wirDAtK?p=preview)
-
