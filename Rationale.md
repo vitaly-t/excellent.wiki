@@ -22,7 +22,7 @@ At the very core of this library sits the notion of a `controller`, which is a f
 <div e-bind="myController">
 ```
 > :information_source: <i>Such an element is often referred to in this library as a `controlled element`.
-<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You can also use HTML5-compliant syntax `data-e-bind`.
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alternative syntax `data-e-bind` is also supported, for HTML5 compliance.
 
 In order to become accessible, each controller needs to be registered:
 ```js
