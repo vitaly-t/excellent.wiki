@@ -1,6 +1,6 @@
-The examples below only show some basic things one can do with the library.
+Live examples of using the library, from simple to advanced ones.
 
-For method reference, please use the [official API], plus the [WiKi] pages.
+For method reference, see the [official API], plus [WiKi] pages.
 
 | Examples        | Plunker      
 | :------------- |:-------------:
