@@ -10,7 +10,7 @@ And substantial part of general documentation is within WiKi here, following the
 
 ### Compatibility
 
-The library supports all browsers from IE9 and later.
+The library supports all modern browsers, from IE9 and later.
 
 [online API documentation]:https://vitaly-t.github.io/excellent
 [Rationale]:https://github.com/vitaly-t/excellent/wiki/Rationale
