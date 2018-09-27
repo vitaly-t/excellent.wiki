@@ -30,7 +30,7 @@ A module is an isolated namespace of controllers, to simplify reuse and distribu
         };
     }
 
-    // Registering every module implemented here:
+    // Each module registers itself:
     e.addModule('myModule', myModule);
 
 })(excellent);
