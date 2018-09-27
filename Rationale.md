@@ -36,6 +36,7 @@ excellent.addController('myController', function(ctrl) {
     //             so you can work with it directly.
 });
 ```
+...while controllers inside modules are available automatically. See [Modules].
 
 And you can assign any number of controllers to an element, via a comma-separated list, which inspires
 creation of simpler and more reusable controllers:
@@ -56,3 +57,4 @@ If you like the overall idea so far, then let's jump into [Getting Started](http
 
 [Performance]:https://github.com/vitaly-t/excellent/wiki/Performance
 [addController]:https://vitaly-t.github.io/excellent/ERoot.html#addController
+[Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
