@@ -1,5 +1,7 @@
 Controller refers to a function that implements it, as it controls the DOM element bound to it.
 
+Each controller uses a namespace that's isolated for each element.
+
 ## Lifespan
 
 A controller's lifespan consists of four stages:
