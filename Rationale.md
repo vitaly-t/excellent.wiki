@@ -24,7 +24,8 @@ At the very core of this library sits the notion of a `controller`, which is a f
 > :information_source: <i>Such an element is often referred to in this library as a `controlled element`.
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alternative syntax `data-e-bind` is also supported, for HTML5 compliance.
 
-In order to become accessible, each controller needs to be registered:
+An application-level controller becomes available when it is registered with [addController]:
+
 ```js
 excellent.addController('myController', function(ctrl) {
     // this = ctrl
@@ -54,3 +55,4 @@ right out of the box. See also [Modules](https://github.com/vitaly-t/excellent/w
 If you like the overall idea so far, then let's jump into [Getting Started](https://github.com/vitaly-t/excellent/wiki/Getting-Started) ;)
 
 [Performance]:https://github.com/vitaly-t/excellent/wiki/Performance
+[addController]:https://vitaly-t.github.io/excellent/ERoot.html#addController
