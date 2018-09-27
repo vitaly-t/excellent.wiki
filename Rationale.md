@@ -38,8 +38,8 @@ excellent.addController('myController', function(ctrl) {
 ```
 ...while controllers inside modules are available automatically. See [Modules].
 
-And you can assign any number of controllers to an element, via a comma-separated list, which inspires
-creation of simpler and more reusable controllers:
+And you can assign any number of controllers to an element, via a comma-separated list, so you can create
+simpler and more reusable controllers:
 
 ```html
 <div e-bind="movable, collapsible, fadeOut">
