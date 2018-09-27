@@ -15,4 +15,4 @@ see [Root Name](https://github.com/vitaly-t/excellent/wiki/Root-Name).
 
 The best way to learn is by looking at [working code examples](./Examples), starting with the simplest ones at the top, and progressing to more interesting ones toward the bottom.
 
-And you will find it a much nicer/friendlier experience, using this library via its TypeScript declarations, see [the usage instructions](https://github.com/vitaly-t/excellent/wiki/TypeScript).
+And you may find it a nicer/friendlier experience, using this library via its TypeScript declarations, see [the usage instructions](https://github.com/vitaly-t/excellent/wiki/TypeScript).
