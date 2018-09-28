@@ -1,5 +1,4 @@
-This is a draft document for ES6 classes support that's currently under development, as an experiment
-that's being developed in branch [class](https://github.com/vitaly-t/excellent/tree/class).
+This is a draft document for ES6 classes support that's currently under development within branch [class](https://github.com/vitaly-t/excellent/tree/class). See also [#23](https://github.com/vitaly-t/excellent/issues/23).
 
 ---
 
@@ -45,6 +44,8 @@ And then passing in such class into [addController] will just work:
 ```js
 app.addController('ctrlName', MyES6Controller);
 ```
+
+In the same way you can set controllers inside modules.
 
 [addController]:https://vitaly-t.github.io/excellent/ERoot.html#addController
 
