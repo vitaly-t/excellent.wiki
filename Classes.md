@@ -1,4 +1,5 @@
 This is a draft document for ES6 classes support that's currently under development within branch [class](https://github.com/vitaly-t/excellent/tree/class). See also [#23](https://github.com/vitaly-t/excellent/issues/23).
+Please note that something may still change before this feature is released.
 
 ---
 
