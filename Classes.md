@@ -20,3 +20,25 @@ class MyES6Controller extends EController {
     }
 }
 ```
+
+A full class signature then can be like this:
+
+```js
+class MyES6Controller extends EController {
+    constructor() {
+        super(arguments);
+
+        // - set up public properties and methods;
+        // - modify HTML, via this.node, if needed
+    }
+
+    onInit(ctrl) {
+    }
+
+    onReady(ctrl) {
+    }
+
+    onDestroy(ctrl) {
+    }
+}
+```
