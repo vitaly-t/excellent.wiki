@@ -32,13 +32,13 @@ class MyES6Controller extends EController {
         // - modify HTML, via this.node, if needed
     }
 
-    onInit(ctrl) {
+    onInit() {
     }
 
-    onReady(ctrl) {
+    onReady() {
     }
 
-    onDestroy(ctrl) {
+    onDestroy() {
     }
 }
 ```
