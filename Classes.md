@@ -13,7 +13,7 @@ class MyES6Controller extends EController {
 }
 ```
 
-And you can optionally make declaration of `EController` explicit, in one of the two ways:
+Class `EController` is exposed globally, but you can locally re-declare it in one of the two ways:
 
 * `var EController;`
 * `const EController = window.EController;`
