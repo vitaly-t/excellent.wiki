@@ -46,7 +46,8 @@ And then passing in such class into [addController] will just work:
 app.addController('ctrlName', MyES6Controller);
 ```
 
-In the same way you can set controllers inside modules.
+The same goes for [Modules], i.e. any controller inside a module can be an ES6 class.
 
 [addController]:https://vitaly-t.github.io/excellent/ERoot.html#addController
+[Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
 
