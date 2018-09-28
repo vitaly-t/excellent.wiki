@@ -1,17 +1,8 @@
 This is a draft document for ES6 classes support that's currently under development, as an experiment.
 
-In order to use ES6 classes as controllers, you would need to add class `EController` to your code:
+---
 
-```js
-class EController {
-    constructor(arg) {
-        this.name = arg[0];
-        this.node = arg[1];
-    }
-}
-```
-
-And then the required minimum for every controller class is as follows:
+The required minimum for every controller class is as follows:
 
 ```js
 class MyES6Controller extends EController {
