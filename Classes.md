@@ -39,3 +39,12 @@ class MyES6Controller extends EController {
     }
 }
 ```
+
+And then passing in such class into [addController] will just work:
+
+```js
+app.addController('ctrlName', MyES6Controller);
+```
+
+[addController]:https://vitaly-t.github.io/excellent/ERoot.html#addController
+
