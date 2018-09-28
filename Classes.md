@@ -13,7 +13,12 @@ class MyES6Controller extends EController {
 }
 ```
 
-A full class signature then can be like this:
+And you can optionally make declaration of `EController` explicit, in one of the two ways:
+
+* `var EController;`
+* `const EController = window.EController;`
+
+A full class signature then can look like this:
 
 ```js
 class MyES6Controller extends EController {
