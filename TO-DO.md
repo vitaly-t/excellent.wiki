@@ -12,3 +12,4 @@ Outstanding for this item in branch `class`:
 
 * Use of `arguments`, which creates a mess, if derived from a class that derives from `EController`
 * Use of `EController` - should it be inside the root namespace instead?
+* Unclear TypeScript changes to be made
