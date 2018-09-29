@@ -10,5 +10,6 @@ https://stackoverflow.com/questions/52012099/new-es6-class-instance-from-an-exis
 
 Outstanding for this item in branch `class`:
 
-* Use of `EController` - should it be inside the root namespace instead?
+* TypeScript is still a mess as to the require/AMD/UMD/System or proper usage in general, and whether `EController`
+should be exposed on the root or not.
 
