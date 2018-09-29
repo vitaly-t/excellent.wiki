@@ -7,23 +7,18 @@ The required minimum for every controller class is as follows:
 
 ```js
 class MyES6Controller extends EController {
-    constructor() {
-        super(arguments);
-    }
 }
 ```
 
-Class `EController` is exposed globally, but you can locally re-declare it in one of the two ways:
+Class `EController` is exposed globally, via `window.EController`.
 
-* `var EController;`
-* `const EController = window.EController;`
-
-A full class signature then can look like this:
+And a full class signature can look like this:
 
 ```js
 class MyES6Controller extends EController {
-    constructor() {
-        super(arguments);
+    constructor(name, node) {
+        // must pass on these exact parameters when using a constructor:
+        super(name, node);
 
         // - set up public properties and methods;
         // - modify HTML, via this.node, if needed
