@@ -18,7 +18,7 @@ And a full class signature can look like this:
 class MyES6Controller extends EController {
     constructor(name, node) {
         // must pass on these exact parameters when using a constructor,
-        // or else an error will be thrown:
+        // or else an error about invalid construction will be thrown:
         super(name, node);
 
         // - set up public properties and methods;
