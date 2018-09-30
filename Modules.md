@@ -44,7 +44,9 @@ An application that includes such module can use its controllers by their full n
 <div e-bind="myModule.movable, myModule.effects.fadeIn, myModule.effects.fadeOut">
 ```
 
-You can also use modules for non-reusable components, splitting the logic of your application.
+Modules can even be used for non-reusable components, splitting the logic of your application.
+
+And you can also use ES6 classes as controllers - see [Classes].
 
 ### Nested Controllers
 
@@ -122,6 +124,7 @@ See also:
 
 [addModule]:https://vitaly-t.github.io/excellent/ERoot.html#addModule
 [addAlias]:https://vitaly-t.github.io/excellent/ERoot.html#addAlias
+[Classes]:https://github.com/vitaly-t/excellent/wiki/Classes
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
 [Inheritance]:https://github.com/vitaly-t/excellent/wiki/Inheritance
 [getCtrlFunc]:https://vitaly-t.github.io/excellent/ERoot.html#getCtrlFunc
