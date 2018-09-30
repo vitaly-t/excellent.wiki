@@ -6,20 +6,9 @@
 
 This library is distributed with its own TypeScript declarations in file [./src/excellent.d.ts](https://github.com/vitaly-t/excellent/blob/master/src/excellent.d.ts).
 
-Although the approach described here may be not optimal, but it is very simple, with no configuration (does not require `tsconfig.json` at all), and it works well. And if you know a better way, then please let me know.
+The integration approach can vary, depending on the transpilation mode - `amd/umd/require/system`, and your application structure, and therefore not detailed here, apart from the general steps.
 
-And if you have to use `tsconfig.json` for something else, then in case it stops this library from working correctly, you will need to provide the following configuration options:
-
-```json
-{
-  "compilerOptions": {
-    "module": "commonjs",
-    "target": "es5"
-  }
-}
-```
-
-_Tested with TypeScript v3.0.1_
+All code has been tested with TypeScript v3.1.1
 
 ### Integration
 
@@ -42,29 +31,6 @@ excellent.addController('myController', (ctrl: EController) => {
     ctrl.node.innerHTML = 'Hello World!';
 });
 ```
-
-If, for example, you name such file `excellent_code.ts`, then you can include it into HTML like this:
-
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <script src="../node_modules/excellent.js/src/excellent.min.js"></script>
-    <script>
-        var exports = {}; // to fix issue with the global exports variable
-    </script>
-    <!-- Here we include all our transpiled files: -->
-    <script src="./excellent_code.js"></script>
-</head>
-<body>
-    <div e-bind="myController">
-    </div>
-</body>
-</html>
-```
-
-Notice a bit of a hack with declaring the global `exports` variable. There must be a way to avoid it, but the author wasn't able to find it yet. If you know how to do it - please let me know.
 
 ### Strictly-Typed Services
 
