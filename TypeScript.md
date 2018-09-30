@@ -37,7 +37,7 @@ excellent.addController('myController', (ctrl: EController) => {
 Here's how you can make `services` namespace strictly-typed:
 
 ```ts
-import {ERoot, EController} from "excellent.js";
+import {ERoot, EController} from 'excellent.js';
 
 // We can optionally specify a namespace with our services:
 declare const excellent: ERoot<MyServices>;
