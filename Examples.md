@@ -2,8 +2,8 @@ Live examples of using the library, from simple to advanced ones.
 
 For method reference, see the [official API], plus [WiKi] pages.
 
-| Examples        | Plunker      
-| :------------- |:-------------:
+| Examples        |            |
+| :------------- |:-------------:|:-------------:
 | Basic use of reusable components / controllers | [ES5](http://plnkr.co/edit/6kj2uyQmhcWqWzIfz0CA?p=preview) | [ES6](http://plnkr.co/edit/HqWz6dT3i1hTGHoHMKTP?p=preview)
 | Communication between controllers and the app | [ES5](http://plnkr.co/edit/8QpV8UgJ2tpfsueZYpfU?p=preview)
 | Testing lifespan + events of a controller and the app | [ES5](http://plnkr.co/edit/vWG925FO0EBRRJvKNO9Z?p=preview)
