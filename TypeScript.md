@@ -99,6 +99,8 @@ c.setMessage('hello!');
 
 ### ES6 syntax
 
+For details on using native ES6 classes as controllers, see [Classes].
+
 ```js
 class MyController extends EController {
 
@@ -118,3 +120,6 @@ const e = document.getElementById('someId');
 const c = <MyController>app.attach(e, 'last');
 c.setMessage('hello!');
 ```
+
+[Classes]:https://github.com/vitaly-t/excellent/wiki/Classes
+
