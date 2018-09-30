@@ -19,6 +19,8 @@ For method reference, see the [official API], plus [WiKi] pages.
 
 Please let me know if you need more specific examples, and I will add those.
 
+And I am adding more ES6 versions of the examples whenever I get a chance ;)
+
 [Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
 [Services]:https://github.com/vitaly-t/excellent/wiki/Services
 [Root Name]:https://github.com/vitaly-t/excellent/wiki/Root-Name
