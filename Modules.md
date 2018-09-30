@@ -1,6 +1,8 @@
 A module is an isolated namespace of controllers, to simplify reuse and distribution.
 
 ```js
+// An isolated module namespace:
+//
 (function (e) {
     'use strict';
 
