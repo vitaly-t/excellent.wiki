@@ -80,7 +80,7 @@ class MyController extends EController {
                      time to release all associated resources, if needed.
         */
     }
-});
+}
 
 excellent.addController('myController', MyController);
 ```
