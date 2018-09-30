@@ -1,4 +1,4 @@
-Controller refers to a function or class that implements it, as it controls the DOM element bound to it.
+Controller refers to a function or class that implements it, as it controls the bound DOM element.
 
 Each controller uses a namespace that's isolated for each element.
 
