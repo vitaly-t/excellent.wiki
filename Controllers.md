@@ -81,6 +81,8 @@ class MyController extends EController {
         */
     }
 });
+
+excellent.addController('myController', MyController);
 ```
 
 See the API:
