@@ -1,4 +1,4 @@
-### Adding this library into your TypeScript project.
+## Adding this library into your TypeScript project.
 
 - [Integration](#integration)
 - [Strictly-Typed Services](#strictly-typed-services)
@@ -10,7 +10,7 @@ The integration approach can vary, depending on the transpilation mode - `amd/um
 
 All code has been tested with TypeScript v3.1.1
 
-### Integration
+## Integration
 
 Add `Excellent.js` to your project as a dependency and install it:
 
@@ -32,7 +32,7 @@ excellent.addController('myController', (ctrl: EController) => {
 });
 ```
 
-### Strictly-Typed Services
+## Strictly-Typed Services
 
 Here's how you can make `services` namespace strictly-typed:
 
@@ -66,9 +66,12 @@ excellent.addController('first', (ctrl: EController) => {
 });
 ```
 
-### Strictly-Typed Controllers
+## Strictly-Typed Controllers
 
-You can use strict types for controllers, and share them for easier integration.
+You can use strict types for controllers, and share them for easier integration,
+using either ES5 or ES6 syntax, as shown below.
+
+### ES5 syntax
 
 ```js
 interface MyController extends EController {
@@ -88,6 +91,28 @@ app.addController('myController', (ctrl: MyController) => {
 ```
 
 If you follow such pattern, then you can re-cast controllers at any point , and use the strict type:
+
+```js
+const e = document.getElementById('someId');
+const c = <MyController>app.attach(e, 'last');
+c.setMessage('hello!');
+```
+
+### ES6 syntax
+
+```js
+class MyController extends EController {
+
+    setMessage(msg: string) {
+        this.node.innerHTML = msg;
+    };
+
+}
+
+app.addController('myController', MyController);
+```
+
+Explicit controller usage example:
 
 ```js
 const e = document.getElementById('someId');
