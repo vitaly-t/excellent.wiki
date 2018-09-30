@@ -68,7 +68,7 @@ excellent.addController('first', (ctrl: EController) => {
 
 ## Strictly-Typed Controllers
 
-You can use strict types for controllers, and share them for easier integration,
+You can optionally use strict types for controllers also, and share them for easier integration,
 using either ES5 or ES6 syntax, as shown below.
 
 ### ES5 syntax
