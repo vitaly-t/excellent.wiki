@@ -12,7 +12,7 @@ All code has been tested with TypeScript v3.1.1
 
 ## Integration
 
-Add `Excellent.js` to your project as a dependency and install it:
+Add `Excellent.js` to your project as a dependency, and install it:
 
 ```
 $ npm install excellent.js
