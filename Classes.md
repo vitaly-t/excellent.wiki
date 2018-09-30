@@ -1,21 +1,20 @@
-This is a draft document for ES6 classes support that's currently under development within branch [class](https://github.com/vitaly-t/excellent/tree/class). See also [#23](https://github.com/vitaly-t/excellent/issues/23).
-Please note that something may still change before this feature is released.
+Version 1.6.0 of the library added support of ES6 classes as controllers.
 
 ---
 
 The required minimum for every controller class is as follows:
 
 ```js
-class MyES6Controller extends EController {
+class MyController extends EController {
 }
 ```
 
-Class `EController` is exposed globally, via `window.EController`.
+The library exposes class `EController` globally, via the `window` object.
 
 And a full class signature can look like this:
 
 ```js
-class MyES6Controller extends EController {
+class MyController extends EController {
     constructor(name, node) {
         // must pass on these exact parameters when using a constructor,
         // or else an error about invalid construction will be thrown:
