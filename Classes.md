@@ -35,7 +35,7 @@ class MyController extends EController {
 }
 ```
 
-And then passing in such class into [addController] will just work:
+And then passing such class into [addController] will just work:
 
 ```js
 app.addController('ctrlName', MyController);
