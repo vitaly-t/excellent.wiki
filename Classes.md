@@ -43,6 +43,11 @@ app.addController('ctrlName', MyController);
 
 The same goes for [Modules], i.e. any controller inside a module can be an ES6 class.
 
+See API:
+* [addController]
+* [addModule]
+
 [addController]:https://vitaly-t.github.io/excellent/ERoot.html#addController
+[addModule]:https://vitaly-t.github.io/excellent/ERoot.html#addModule
 [Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
 
