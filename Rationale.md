@@ -16,7 +16,7 @@ This library compliments direct work with DOM elements, while offering the funda
 
 ---
 
-At the very core of this library sits the notion of a `controller`, which is a function linked to a DOM element via an isolated scope, giving you a level of control typical for reusable components:
+At the very core of this library sits the notion of a `controller`, which is a function or class linked to a DOM element via an isolated scope, giving you a level of control typical for reusable components:
 
 ```html
 <div e-bind="myController">
