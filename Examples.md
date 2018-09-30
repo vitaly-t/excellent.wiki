@@ -14,7 +14,7 @@ For method reference, see the [official API], plus [WiKi] pages.
 | A templated list of controlled elements | [ES5](http://plnkr.co/edit/Facol7fPl3U30AZpzxNA?p=preview)
 | Dynamic module loading | [ES5](http://plnkr.co/edit/M8QI6zFMtHqkL9tbtvh3?p=preview)
 | Testing scalability | [ES5](http://plnkr.co/edit/Q1SmfYWwxXBvFlN2Gsks?p=preview)
-| Dynamically loaded views | [ES5](http://plnkr.co/edit/73WbaTZ7nX9jQLeVmSon?p=preview)
+| Dynamically loaded views | [ES5](http://plnkr.co/edit/73WbaTZ7nX9jQLeVmSon?p=preview), [ES6](http://plnkr.co/edit/rRhmrWvng9Hv0jtZTXeU?p=preview)
 | Playing with movable elements | [ES5](http://plnkr.co/edit/3oG4d9QqBbZ55wirDAtK?p=preview), [ES6](http://plnkr.co/edit/uQKufe6EvCbqblSwRDRQ?p=preview)
 
 Please let me know if you need more specific examples, and I will add those.
