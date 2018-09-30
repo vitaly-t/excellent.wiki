@@ -38,7 +38,7 @@ class MyController extends EController {
 And then passing in such class into [addController] will just work:
 
 ```js
-app.addController('ctrlName', MyES6Controller);
+app.addController('ctrlName', MyController);
 ```
 
 The same goes for [Modules], i.e. any controller inside a module can be an ES6 class.
