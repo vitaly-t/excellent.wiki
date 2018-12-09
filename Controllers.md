@@ -46,10 +46,9 @@ The same when using an ES6 class as a controller:
 ```js
 class MyController extends EController {
     // If you want to use a constructor in your controller class,
-    // then it must follow this exact construction signature below,
-    // or else there will be a construction-related error thrown:
-    constructor(name, node) {
-        super(name, node); // this must be the first call
+    // you need to pass on Controller Context to the parent:
+    constructor(cc) {
+        super(cc); // this must be the first call
 
         /*
             STAGE-1: Construction
