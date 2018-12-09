@@ -1,7 +1,3 @@
-Version 1.6.0 of the library added support of ES6 classes as controllers.
-
----
-
 The required minimum for every controller class is as follows:
 
 ```js
@@ -15,10 +11,10 @@ And a full class signature can look like this:
 
 ```js
 class MyController extends EController {
-    constructor(name, node) {
-        // must pass on these exact parameters when using a constructor,
+    constructor(cc) {
+        // must pass on Controller Context when using a constructor,
         // or else an error about invalid construction will be thrown:
-        super(name, node);
+        super(cc);
 
         // - set up public properties and methods;
         // - modify HTML, via this.node, if needed
@@ -50,4 +46,3 @@ See API:
 [addController]:https://vitaly-t.github.io/excellent/ERoot.html#addController
 [addModule]:https://vitaly-t.github.io/excellent/ERoot.html#addModule
 [Modules]:https://github.com/vitaly-t/excellent/wiki/Modules
-
