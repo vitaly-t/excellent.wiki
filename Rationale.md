@@ -50,7 +50,7 @@ simpler and more reusable controllers:
 This library can be used along with any other framework, side-by-side, without conflicts.
 
 This means you can create whole libraries of reusable components or widgets that you can easily integrate
-into any existing project, a since all your code here works directly with DOM, they will just work,
+into any existing project, and since all your code here works directly with DOM, they will just work,
 right out of the box. See also [Modules](https://github.com/vitaly-t/excellent/wiki/Modules) and [Inheritance](https://github.com/vitaly-t/excellent/wiki/Inheritance).
 
 If you like the overall idea so far, then let's jump into [Getting Started](https://github.com/vitaly-t/excellent/wiki/Getting-Started) ;)
