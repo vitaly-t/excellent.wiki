@@ -77,7 +77,7 @@ You can create an alias with just a single line:
 app.addAlias('aliasName', ['controller1', 'controller2']);
 ```
 
-and configure controllers at the same time:
+and even configure controllers at the same time:
 
 ```js
 app.addAlias('aliasName', ['controller1', 'controller2'], function(c1, c2) {
