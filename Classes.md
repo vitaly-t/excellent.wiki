@@ -1,3 +1,5 @@
+This library offers optional use of ES6 classes as controllers.
+
 The required minimum for every controller class is as follows:
 
 ```js
